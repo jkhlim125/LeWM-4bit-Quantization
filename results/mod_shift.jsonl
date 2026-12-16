@@ -1,0 +1,2 @@
+{"env": "pusht", "sig": 0.1228, "common": 0.1027, "spec": 0.0275, "mag": 0.4522, "common_over_sig": 0.8162, "spec_over_sig": 0.2262, "neg_frac": 0.4989, "n": 64, "k": 128, "time": "2026-11-28 17:35"}
+{"env": "tworoom", "sig": 0.2353, "common": 0.0698, "spec": 0.0349, "mag": 0.7421, "common_over_sig": 0.3096, "spec_over_sig": 0.1467, "neg_frac": 0.3511, "n": 64, "k": 128, "time": "2026-11-28 17:35"}

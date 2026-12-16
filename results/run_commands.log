@@ -1,0 +1,1039 @@
+[2026-11-23 21:52:48] start smoke_fp_mps eval.num_eval=4
+[2026-11-23 21:53:27] start smoke_fp_mps2 eval.num_eval=4
+[2026-11-23 21:54:10] start smoke_fp_cpu eval.num_eval=4 device=cpu solver.device=cpu
+[2026-11-23 21:54:50] start smoke_w4a4 eval.num_eval=4 +quant.wbits=4 +quant.abits=4
+[2026-11-23 21:56:55] start fp_n30 
+[2026-11-23 22:02:52] start measure smoke_fp --n 32 --check_order
+[2026-11-23 22:03:04] start measure smoke_w4a4 --wbits 4 --abits 4 --n 32
+[2026-11-23 22:03:24] start fp_n10 solver.n_steps=10
+[2026-11-23 22:05:40] start measure m_fp_check --n 64 --check_order
+[2026-11-23 22:05:54] start all_w4a4 +quant.wbits=4 +quant.abits=4
+[2026-11-23 22:16:55] start measure m_all_w4a4 m_all_w4a4 --n 512 --wbits 4 --abits 4
+[2026-11-23 22:19:13] start measure m_enc_w4a4 m_enc_w4a4 --n 512 --wbits 4 --abits 4 --parts encoder
+[2026-11-23 22:21:30] start measure m_pred_w4a4 m_pred_w4a4 --n 512 --wbits 4 --abits 4 --parts predictor
+[2026-11-23 22:23:26] start measure m_rest_w4a4 m_rest_w4a4 --n 512 --wbits 4 --abits 4 --parts action_encoder,projector,pred_proj
+[2026-11-23 22:25:22] start measure m_all_w3a3 m_all_w3a3 --n 512 --wbits 3 --abits 3
+[2026-11-23 22:27:39] start measure m_enc_w3a3 m_enc_w3a3 --n 512 --wbits 3 --abits 3 --parts encoder
+[2026-11-23 22:29:55] start measure m_pred_w3a3 m_pred_w3a3 --n 512 --wbits 3 --abits 3 --parts predictor
+[2026-11-23 22:31:51] start measure m_all_w4 m_all_w4 --n 512 --wbits 4
+[2026-11-23 22:33:42] start measure m_all_w3 m_all_w3 --n 512 --wbits 3
+[2026-11-23 22:35:34] start measure m_all_w8a8 m_all_w8a8 --n 512 --wbits 8 --abits 8
+[2026-11-23 22:37:50] start measure m_fp m_fp --n 512
+[2026-11-23 22:39:07] start all_w4a4_n10 solver.n_steps=10 +quant.wbits=4 +quant.abits=4
+[2026-11-23 22:42:55] start all_w3a3_n10 solver.n_steps=10 +quant.wbits=3 +quant.abits=3
+[2026-11-23 22:47:25] start enc_w4a4_n10 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder]
+[2026-11-23 22:50:07] start pred_w4a4_n10 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor]
+[2026-11-23 22:53:07] start rest_w4a4_n10 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[action_encoder,projector,pred_proj]
+[2026-11-23 22:55:32] start mixA_e6p3r4_n10 solver.n_steps=10 +quant.mixed={encoder:[6,8],predictor:[3,4],rest:[4,4]}
+[2026-11-23 22:58:43] start mixB_e8p2r4_n10 solver.n_steps=10 +quant.mixed={encoder:[8,8],predictor:[2,4],rest:[4,4]}
+[2026-11-23 23:03:02] start mix0_e4p4r4_ea8_n10 solver.n_steps=10 +quant.mixed={encoder:[4,8],predictor:[4,4],rest:[4,4]}
+[2026-11-23 23:06:36] start fp_n10_s43 solver.n_steps=10 seed=43
+[2026-11-23 23:08:57] start enc_w4a4_n10_s43 solver.n_steps=10 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder]
+[2026-11-23 23:11:34] start pred_w4a4_n10_s43 solver.n_steps=10 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor]
+[2026-11-23 23:14:43] start all_w4a4_n10_s43 solver.n_steps=10 seed=43 +quant.wbits=4 +quant.abits=4
+[2026-11-23 23:18:40] start fp_n10_s44 solver.n_steps=10 seed=44
+[2026-11-23 23:20:52] start enc_w4a4_n10_s44 solver.n_steps=10 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder]
+[2026-11-23 23:23:32] start pred_w4a4_n10_s44 solver.n_steps=10 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor]
+[2026-11-23 23:26:33] start all_w4a4_n10_s44 solver.n_steps=10 seed=44 +quant.wbits=4 +quant.abits=4
+[2026-11-23 23:30:16] start mixA_e6p3r4_n10_s43 solver.n_steps=10 seed=43 +quant.mixed={encoder:[6,8],predictor:[3,4],rest:[4,4]}
+[2026-11-23 23:33:33] start mix0_e4p4r4_ea8_n10_s43 solver.n_steps=10 seed=43 +quant.mixed={encoder:[4,8],predictor:[4,4],rest:[4,4]}
+[2026-11-23 23:37:05] start mixA_e6p3r4_n10_s44 solver.n_steps=10 seed=44 +quant.mixed={encoder:[6,8],predictor:[3,4],rest:[4,4]}
+[2026-11-23 23:40:15] start mix0_e4p4r4_ea8_n10_s44 solver.n_steps=10 seed=44 +quant.mixed={encoder:[4,8],predictor:[4,4],rest:[4,4]}
+[2026-11-23 23:43:35] start measure slim_w4 slim_w4 --bs 32 --steps 30
+[2026-11-23 23:44:33] start measure slim_w3 slim_w3 --bs 32 --steps 30
+[2026-11-23 23:45:22] start measure slim_w4_p28 slim_w4_p28 --bs 32 --steps 30
+[2026-11-23 23:45:39] start measure orig orig --bs 32 --steps 30
+[2026-11-23 23:48:00] start mixC_e8p4r4_n10 solver.n_steps=10 +quant.mixed={encoder:[8,8],predictor:[4,4],rest:[4,4]}
+[2026-11-23 23:51:10] start enc_w3a3_n10 solver.n_steps=10 +quant.wbits=3 +quant.abits=3 +quant.parts=[encoder]
+[2026-11-23 23:54:37] start pred_w3a3_n10 solver.n_steps=10 +quant.wbits=3 +quant.abits=3 +quant.parts=[predictor]
+[2026-11-23 23:57:57] start all_w4_n10 solver.n_steps=10 +quant.wbits=4
+[2026-11-24 00:00:25] start all_w3_n10 solver.n_steps=10 +quant.wbits=3
+[2026-11-24 00:03:28] start all_w8a8_n10 solver.n_steps=10 +quant.wbits=8 +quant.abits=8
+[2026-11-24 00:06:39] start measure m_enc_w4a4_self m_enc_w4a4_self --n 512 --wbits 4 --abits 4 --parts encoder
+[2026-11-24 00:09:00] start measure m_pred_w4a4_self m_pred_w4a4_self --n 512 --wbits 4 --abits 4 --parts predictor
+[2026-11-24 00:10:56] start measure m_all_w4a4_self m_all_w4a4_self --n 512 --wbits 4 --abits 4
+[2026-11-24 01:45:40] start rb_enc_w4a4_s42 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_out=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-24 01:48:44] start measure ra1 ra1 --ranges results/ranges/enc_w4a4_tworoom.pt --targets q,fp --steps 4000
+[2026-11-24 01:49:10] start pusht_smoke_fp eval.num_eval=4
+[2026-11-24 01:50:29] start measure ra1b ra1b --ranges results/ranges/enc_w4a4_tworoom.pt --targets q,fp --steps 4000
+[2026-11-24 01:56:05] start measure ra2 ra2 --ranges results/ranges/enc_w4a4_tworoom.pt --targets q,fp --steps 4000 --blocks 150 --val_blocks 20 --stride 5
+[2026-11-24 02:17:44] start re_enc_w4a4_s42 policy=lewm_tworoom_realign_q solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-24 02:19:45] start measure vc1 vc1 --ranges results/ranges/enc_w4a4_tworoom.pt
+[2026-11-24 02:21:54] start rc_enc_w4a4_s42 policy=lewm_tworoom_realign_fp solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-24 02:24:05] start rc_fp_s42 policy=lewm_tworoom_realign_fp solver.n_steps=10
+[2026-11-24 02:26:10] start rb_all_w4a4_s42 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-24 02:29:47] start re_all_w4a4_s42 policy=lewm_tworoom_realign_q solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-24 02:32:57] start gfp_enc_w4a4_s42 +goal_fp=true solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-24 02:35:03] start re_fp_s42 policy=lewm_tworoom_realign_q solver.n_steps=10
+[2026-11-24 02:37:01] start gq_fp_s42 +goal_q=true +goal_q_ranges=results/ranges/enc_w4a4_tworoom.pt solver.n_steps=10
+[2026-11-24 02:39:18] start measure rk1 rk1 --ranges results/ranges/enc_w4a4_tworoom.pt --n 256 --k 64
+[2026-11-24 02:41:56] start pusht_fp 
+[2026-11-24 02:47:57] start pusht_all_w4a4 +quant.wbits=4 +quant.abits=4
+[2026-11-24 02:59:35] start pusht_enc_w4a4 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder]
+[2026-11-24 03:08:02] start pusht_pred_w4a4 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor]
+[2026-11-24 03:17:13] start pusht_mixA +quant.mixed={encoder:[6,8],predictor:[3,4],rest:[4,4]}
+[2026-11-24 03:28:16] start pusht_fp_s43 seed=43
+[2026-11-24 03:34:11] start pusht_fp_s44 seed=44
+[2026-11-24 03:40:07] start rb_all_w4a4_seq_s42 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt +quant.seq_calib=true
+[2026-11-24 03:43:32] start re_all_w4a4_seq_s42 policy=lewm_tworoom_realign_q solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt +quant.seq_calib=true
+[2026-11-24 03:46:36] start measure rk2 rk2 --ranges results/ranges/enc_w4a4_tworoom.pt --n 256 --k 64 --sigma 0.3
+[2026-11-24 03:49:12] start rb_enc_w4a4_s43 seed=43 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-24 03:51:25] start rb_all_w4a4_ro_s42 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt +quant.ranges_out=results/ranges/all_w4a4_tworoom.pt
+[2026-11-24 03:54:55] start measure qsmoke qsmoke --ranges results/ranges/all_w4a4_tworoom.pt --parts encoder,projector --targets q --steps 20 --blocks 2 --val_blocks 1 --qat 4,4 --out lewm_tworoom_qatsmoke
+[2026-11-24 03:55:17] start re_enc_w4a4_s43 seed=43 policy=lewm_tworoom_realign_q solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-24 03:57:21] start rc_enc_w4a4_s43 seed=43 policy=lewm_tworoom_realign_fp solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-24 03:59:42] start rc_fp_s43 seed=43 policy=lewm_tworoom_realign_fp solver.n_steps=10
+[2026-11-24 04:01:51] start rb_enc_w4a4_s44 seed=44 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-24 04:04:10] start re_enc_w4a4_s44 seed=44 policy=lewm_tworoom_realign_q solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-24 04:06:06] start rc_enc_w4a4_s44 seed=44 policy=lewm_tworoom_realign_fp solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-24 04:08:18] start rc_fp_s44 seed=44 policy=lewm_tworoom_realign_fp solver.n_steps=10
+[2026-11-24 04:10:23] start re_fp_s43 seed=43 policy=lewm_tworoom_realign_q solver.n_steps=10
+[2026-11-24 04:12:28] start gfp_enc_w4a4_s43 seed=43 +goal_fp=true solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-24 04:14:38] start gq_fp_s43 seed=43 +goal_q=true +goal_q_ranges=results/ranges/enc_w4a4_tworoom.pt solver.n_steps=10
+[2026-11-24 04:16:57] start re_fp_s44 seed=44 policy=lewm_tworoom_realign_q solver.n_steps=10
+[2026-11-24 04:19:10] start gfp_enc_w4a4_s44 seed=44 +goal_fp=true solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-24 04:21:18] start gq_fp_s44 seed=44 +goal_q=true +goal_q_ranges=results/ranges/enc_w4a4_tworoom.pt solver.n_steps=10
+[2026-11-24 04:23:33] start pusht_cal_enc eval.num_eval=4 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_out=results/ranges/enc_w4a4_pusht.pt
+[2026-11-24 04:25:10] start pusht_rb_enc_w4a4_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_pusht.pt
+[2026-11-24 04:33:20] start pusht_gfp_enc_w4a4_s42 +goal_fp=true +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_pusht.pt
+[2026-11-24 04:40:51] start pusht_gq_fp_s42 +goal_q=true +goal_q_ranges=results/ranges/enc_w4a4_pusht.pt
+[2026-11-24 04:48:00] start measure pra1 pra1 --ranges results/ranges/enc_w4a4_pusht.pt --targets q,fp --steps 4000 --blocks 150 --val_blocks 20 --stride 5 --policy lewm_pusht --dataset pusht_expert_train.h5 --out lewm_pusht_realign
+[2026-11-24 05:08:23] start pusht_re_enc_w4a4_s42 policy=lewm_pusht_realign_q +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_pusht.pt
+[2026-11-24 05:15:38] start pusht_rc_enc_w4a4_s42 policy=lewm_pusht_realign_fp +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_pusht.pt
+[2026-11-24 05:23:10] start pusht_re_fp_s42 policy=lewm_pusht_realign_q
+[2026-11-24 05:30:34] start pusht_rc_fp_s42 policy=lewm_pusht_realign_fp
+[2026-11-24 05:36:41] start measure qa1 qa1 --ranges results/ranges/all_w4a4_tworoom.pt --parts encoder,projector --targets q,fp --steps 4000 --blocks 150 --val_blocks 20 --stride 5 --qat 4,4 --out lewm_tworoom_qat
+[2026-11-24 06:01:07] start measure pb_tworoom pb_tworoom --env tworoom --ranges results/ranges/enc_w4a4_tworoom.pt
+[2026-11-24 06:04:16] start measure pb_pusht pb_pusht --env pusht --ranges results/ranges/enc_w4a4_pusht.pt
+[2026-11-24 06:07:25] start re_qat_all_s42 seed=42 policy=lewm_tworoom_qat_q solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_tworoom_qat_q_all.pt
+[2026-11-24 06:10:00] start rc_qat_all_s42 seed=42 policy=lewm_tworoom_qat_fp solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_tworoom_qat_fp_all.pt
+[2026-11-24 06:12:51] start re_qat_all_s43 seed=43 policy=lewm_tworoom_qat_q solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_tworoom_qat_q_all.pt
+[2026-11-24 06:15:28] start rc_qat_all_s43 seed=43 policy=lewm_tworoom_qat_fp solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_tworoom_qat_fp_all.pt
+[2026-11-24 06:18:32] start re_qat_all_s44 seed=44 policy=lewm_tworoom_qat_q solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_tworoom_qat_q_all.pt
+[2026-11-24 06:21:13] start rc_qat_all_s44 seed=44 policy=lewm_tworoom_qat_fp solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_tworoom_qat_fp_all.pt
+[2026-11-24 06:24:04] start pusht_rb_enc_w4a4_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_pusht.pt
+[2026-11-24 06:32:03] start pusht_gfp_enc_w4a4_s43 seed=43 +goal_fp=true +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_pusht.pt
+[2026-11-24 06:39:51] start pusht_gq_fp_s43 seed=43 +goal_q=true +goal_q_ranges=results/ranges/enc_w4a4_pusht.pt
+[2026-11-24 06:47:17] start pusht_rb_enc_w4a4_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_pusht.pt
+[2026-11-24 06:54:37] start pusht_gfp_enc_w4a4_s44 seed=44 +goal_fp=true +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_pusht.pt
+[2026-11-24 07:01:39] start pusht_gq_fp_s44 seed=44 +goal_q=true +goal_q_ranges=results/ranges/enc_w4a4_pusht.pt
+[2026-11-24 07:08:37] start pusht_re_enc_w4a4_s43 seed=43 policy=lewm_pusht_realign_q +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_pusht.pt
+[2026-11-24 07:16:18] start pusht_re_enc_w4a4_s44 seed=44 policy=lewm_pusht_realign_q +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_pusht.pt
+[2026-11-24 07:24:06] start measure ras1 ras1 --ranges results/ranges/enc_w4a4_tworoom.pt --targets q --steps 4000 --blocks 150 --val_blocks 20 --stride 5 --seed 1 --out lewm_tworoom_realign_s1
+[2026-11-24 07:39:27] start re1_enc_w4a4_s42 seed=42 policy=lewm_tworoom_realign_s1_q solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-24 07:41:21] start re1_enc_w4a4_s43 seed=43 policy=lewm_tworoom_realign_s1_q solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-24 07:43:18] start re1_enc_w4a4_s44 seed=44 policy=lewm_tworoom_realign_s1_q solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-24 07:45:15] start measure ras2 ras2 --ranges results/ranges/enc_w4a4_tworoom.pt --targets q --steps 4000 --blocks 150 --val_blocks 20 --stride 5 --seed 2 --out lewm_tworoom_realign_s2
+[2026-11-24 08:00:51] start re2_enc_w4a4_s42 seed=42 policy=lewm_tworoom_realign_s2_q solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-24 08:02:49] start re2_enc_w4a4_s43 seed=43 policy=lewm_tworoom_realign_s2_q solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-24 08:04:56] start re2_enc_w4a4_s44 seed=44 policy=lewm_tworoom_realign_s2_q solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-24 08:07:00] start rb_enc_w4a4_n30_s42 solver.n_steps=30 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-24 08:13:41] start re_enc_w4a4_n30_s42 policy=lewm_tworoom_realign_q solver.n_steps=30 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-24 09:22:56] start pusht_pred_w4a4_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor]
+[2026-11-24 09:35:25] start pusht_enc_w4a4_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder]
+[2026-11-24 09:43:52] start pusht_all_w4a4_s43 seed=43 +quant.wbits=4 +quant.abits=4
+[2026-11-24 09:56:11] start pusht_mixA_s43 seed=43 +quant.mixed={encoder:[6,8],predictor:[3,4],rest:[4,4]}
+[2026-11-24 10:07:39] start pusht_pred_w4a4_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor]
+[2026-11-24 10:18:35] start pusht_all_w4a4_s44 seed=44 +quant.wbits=4 +quant.abits=4
+[2026-11-24 10:31:15] start pusht_mixA_s44 seed=44 +quant.mixed={encoder:[6,8],predictor:[3,4],rest:[4,4]}
+[2026-11-24 10:43:41] start pusht_encblk_embed +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.enc_embed=true
+[2026-11-24 10:50:48] start pusht_pred_w4a4_ro_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_out=results/ranges/pred_w4a4_pusht.pt
+[2026-11-24 10:59:56] start pusht_pred_w4a4_ri_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt
+[2026-11-24 11:09:30] start pusht_pred_w4a4_ri_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt
+[2026-11-24 11:18:40] start pusht_encblk_0to2 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.enc_blocks=[0,1,2] +quant.ranges_in=results/ranges/enc_w4a4_pusht.pt
+[2026-11-24 11:24:52] start pusht_encblk_3to5 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.enc_blocks=[3,4,5] +quant.ranges_in=results/ranges/enc_w4a4_pusht.pt
+[2026-11-24 11:30:54] start pusht_encblk_6to8 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.enc_blocks=[6,7,8] +quant.ranges_in=results/ranges/enc_w4a4_pusht.pt
+[2026-11-24 11:37:55] start pusht_encblk_9to11 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.enc_blocks=[9,10,11] +quant.ranges_in=results/ranges/enc_w4a4_pusht.pt
+[2026-11-24 11:44:24] start attn_smoke eval.num_eval=4 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.attn_bits=4
+[2026-11-24 11:45:04] start pusht_encblk_0to5 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.enc_blocks=[0,1,2,3,4,5] +quant.ranges_in=results/ranges/enc_w4a4_pusht.pt
+[2026-11-24 11:51:40] start pusht_encblk_6to11 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.enc_blocks=[6,7,8,9,10,11] +quant.ranges_in=results/ranges/enc_w4a4_pusht.pt
+[2026-11-24 11:59:05] start pusht_enc_w4only +quant.wbits=4 +quant.parts=[encoder]
+[2026-11-24 12:05:12] start pusht_enc_a4only +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_pusht.pt
+[2026-11-24 12:13:09] start all_w4a4_attn solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.attn_bits=4
+[2026-11-24 12:17:55] start pred_w4a4_attn solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.attn_bits=4 +quant.parts=[predictor]
+[2026-11-24 12:21:11] start pusht_all_w4a4_attn +quant.wbits=4 +quant.abits=4 +quant.attn_bits=4
+[2026-11-24 12:36:57] start pusht_pred_w4a4_attn +quant.wbits=4 +quant.abits=4 +quant.attn_bits=4 +quant.parts=[predictor]
+[2026-11-24 12:47:29] start pusht_mix0f_s42 +quant.mixed={encoder:[4,8],predictor:[4,4],rest:[4,4]} +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt
+[2026-11-24 12:58:46] start pusht_allf_s42 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/encpred_w4a4_pusht.pt
+[2026-11-24 13:11:00] start pusht_mix0f_s43 seed=43 +quant.mixed={encoder:[4,8],predictor:[4,4],rest:[4,4]} +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt
+[2026-11-24 13:22:46] start pusht_allf_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/encpred_w4a4_pusht.pt
+[2026-11-24 13:34:54] start pusht_mix0f_s44 seed=44 +quant.mixed={encoder:[4,8],predictor:[4,4],rest:[4,4]} +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt
+[2026-11-24 13:46:53] start pusht_allf_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/encpred_w4a4_pusht.pt
+[2026-11-24 13:59:16] start all_w4a4_attn_s43 seed=43 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.attn_bits=4
+[2026-11-24 14:03:59] start all_w4a4_attn_s44 seed=44 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.attn_bits=4
+[2026-11-24 14:08:54] start pred_w4a4_attn_s43 seed=43 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.attn_bits=4 +quant.parts=[predictor]
+[2026-11-24 14:12:15] start pred_w4a4_attn_s44 seed=44 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.attn_bits=4 +quant.parts=[predictor]
+[2026-11-24 14:15:29] start measure ranz ranz --ranges results/ranges/enc_w4a4_tworoom.pt --targets fpnoise --steps 4000 --blocks 150 --val_blocks 20 --stride 5 --out lewm_tworoom_realign
+[2026-11-24 14:30:50] start rn_fp_s42 policy=lewm_tworoom_realign_fpnoise solver.n_steps=10
+[2026-11-24 14:32:54] start rn_fp_s43 seed=43 policy=lewm_tworoom_realign_fpnoise solver.n_steps=10
+[2026-11-24 14:34:57] start rn_fp_s44 seed=44 policy=lewm_tworoom_realign_fpnoise solver.n_steps=10
+[2026-11-24 14:37:01] start rn_enc_w4a4_s42 policy=lewm_tworoom_realign_fpnoise solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-24 14:39:14] start rn_enc_w4a4_s43 seed=43 policy=lewm_tworoom_realign_fpnoise solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-24 14:41:40] start rn_enc_w4a4_s44 seed=44 policy=lewm_tworoom_realign_fpnoise solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-24 14:43:47] start rb_enc_w4a4_n30_s43 seed=43 solver.n_steps=30 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-24 14:50:46] start re_enc_w4a4_n30_s43 seed=43 policy=lewm_tworoom_realign_q solver.n_steps=30 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-24 14:56:48] start rb_enc_w4a4_n30_s44 seed=44 solver.n_steps=30 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-24 15:03:18] start re_enc_w4a4_n30_s44 seed=44 policy=lewm_tworoom_realign_q solver.n_steps=30 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-27 00:46:30] start measure pf_tr pf_tr --env tworoom --ranges results/ranges/enc_w4a4_tworoom.pt --n 128 --k 300
+[2026-11-27 00:47:58] start measure pf_tr_s03 pf_tr_s03 --env tworoom --ranges results/ranges/enc_w4a4_tworoom.pt --n 128 --k 300 --sigma 0.3
+[2026-11-27 00:49:24] start measure pf_pt pf_pt --env pusht --ranges results/ranges/enc_w4a4_pusht.pt --n 128 --k 300
+[2026-11-27 00:50:51] start measure pf_pt_s03 pf_pt_s03 --env pusht --ranges results/ranges/enc_w4a4_pusht.pt --n 128 --k 300 --sigma 0.3
+[2026-11-27 00:52:15] start measure ecal_tr ecal_tr --env tworoom --ranges results/ranges/enc_w4a4_tworoom.pt --out lewm_tworoom_enccal
+[2026-11-27 01:32:09] start measure ecal_tr ecal_tr --env tworoom --ranges results/ranges/enc_w4a4_tworoom.pt --out lewm_tworoom_enccal --bs 8
+[2026-11-27 02:04:23] start ecal_enc_w4a4_s42 seed=42 policy=lewm_tworoom_enccal solver.n_steps=10 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_tworoom_enccal.pt
+[2026-11-27 02:06:27] start ecal_enc_w4a4_s43 seed=43 policy=lewm_tworoom_enccal solver.n_steps=10 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_tworoom_enccal.pt
+[2026-11-27 02:08:38] start ecal_enc_w4a4_s44 seed=44 policy=lewm_tworoom_enccal solver.n_steps=10 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_tworoom_enccal.pt
+[2026-11-27 02:10:42] start measure pf_tr_cal pf_tr_cal --env tworoom --enc_policy lewm_tworoom_enccal --wbits 0 --ranges results/ranges/lewm_tworoom_enccal.pt --n 128 --k 300
+[2026-11-27 02:12:00] start measure racal_tr racal_tr --ranges results/ranges/lewm_tworoom_enccal.pt --wbits 0 --targets q --steps 4000 --blocks 150 --val_blocks 20 --stride 5 --policy lewm_tworoom_enccal --dataset tworoom.h5 --out lewm_tworoom_enccal_realign
+[2026-11-27 02:27:23] start recal_enc_w4a4_s42 seed=42 policy=lewm_tworoom_enccal_realign_q solver.n_steps=10 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_tworoom_enccal.pt
+[2026-11-27 02:29:33] start recal_enc_w4a4_s43 seed=43 policy=lewm_tworoom_enccal_realign_q solver.n_steps=10 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_tworoom_enccal.pt
+[2026-11-27 02:31:47] start recal_enc_w4a4_s44 seed=44 policy=lewm_tworoom_enccal_realign_q solver.n_steps=10 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_tworoom_enccal.pt
+[2026-11-27 02:34:00] start measure ecal_pt ecal_pt --env pusht --ranges results/ranges/enc_w4a4_pusht.pt --out lewm_pusht_enccal --bs 8
+[2026-11-27 03:05:51] start pusht_ecal_enc_w4a4_s42 seed=42 policy=lewm_pusht_enccal +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_pusht_enccal.pt
+[2026-11-27 03:12:27] start pusht_ecal_enc_w4a4_s43 seed=43 policy=lewm_pusht_enccal +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_pusht_enccal.pt
+[2026-11-27 03:18:46] start pusht_ecal_enc_w4a4_s44 seed=44 policy=lewm_pusht_enccal +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_pusht_enccal.pt
+[2026-11-27 03:25:23] start measure pf_pt_cal pf_pt_cal --env pusht --enc_policy lewm_pusht_enccal --wbits 0 --ranges results/ranges/lewm_pusht_enccal.pt --n 128 --k 300
+[2026-11-27 03:26:41] start measure racal_pt racal_pt --ranges results/ranges/lewm_pusht_enccal.pt --wbits 0 --targets q --steps 4000 --blocks 150 --val_blocks 20 --stride 5 --policy lewm_pusht_enccal --dataset pusht_expert_train.h5 --out lewm_pusht_enccal_realign
+[2026-11-27 03:42:05] start pusht_recal_enc_w4a4_s42 seed=42 policy=lewm_pusht_enccal_realign_q +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_pusht_enccal.pt
+[2026-11-27 03:48:48] start pusht_recal_enc_w4a4_s43 seed=43 policy=lewm_pusht_enccal_realign_q +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_pusht_enccal.pt
+[2026-11-27 03:55:18] start pusht_recal_enc_w4a4_s44 seed=44 policy=lewm_pusht_enccal_realign_q +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_pusht_enccal.pt
+[2026-11-27 04:02:11] start pusht_pcal4_c1_ro +calib_only=true +calib_seed=1 +calib_episodes=4 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_out=results/ranges/pcal/pusht_pred_c4_1.pt
+[2026-11-27 04:02:59] start pusht_pcal4_c1_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_1.pt
+[2026-11-27 04:11:49] start pusht_pcal4_c2_ro +calib_only=true +calib_seed=2 +calib_episodes=4 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_out=results/ranges/pcal/pusht_pred_c4_2.pt
+[2026-11-27 04:12:37] start pusht_pcal4_c2_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_2.pt
+[2026-11-27 04:20:49] start pusht_pcal4_c3_ro +calib_only=true +calib_seed=3 +calib_episodes=4 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_out=results/ranges/pcal/pusht_pred_c4_3.pt
+[2026-11-27 04:21:37] start pusht_pcal4_c3_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_3.pt
+[2026-11-27 04:30:25] start pusht_pcal4_c4_ro +calib_only=true +calib_seed=4 +calib_episodes=4 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_out=results/ranges/pcal/pusht_pred_c4_4.pt
+[2026-11-27 04:31:31] start pusht_pcal4_c4_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_4.pt
+[2026-11-27 04:39:50] start pusht_pcal4_c5_ro +calib_only=true +calib_seed=5 +calib_episodes=4 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_out=results/ranges/pcal/pusht_pred_c4_5.pt
+[2026-11-27 04:40:43] start pusht_pcal4_c5_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_5.pt
+[2026-11-27 04:49:31] start pusht_pcal4_c6_ro +calib_only=true +calib_seed=6 +calib_episodes=4 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_out=results/ranges/pcal/pusht_pred_c4_6.pt
+[2026-11-27 04:50:18] start pusht_pcal4_c6_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_6.pt
+[2026-11-27 04:59:07] start pusht_pcal4_c7_ro +calib_only=true +calib_seed=7 +calib_episodes=4 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_out=results/ranges/pcal/pusht_pred_c4_7.pt
+[2026-11-27 05:00:01] start pusht_pcal4_c7_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt
+[2026-11-27 05:11:48] start pusht_pcal4_c8_ro +calib_only=true +calib_seed=8 +calib_episodes=4 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_out=results/ranges/pcal/pusht_pred_c4_8.pt
+[2026-11-27 05:12:41] start pusht_pcal4_c8_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_8.pt
+[2026-11-27 05:21:29] start pusht_pcal16_c1_ro +calib_only=true +calib_seed=1 +calib_episodes=16 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_out=results/ranges/pcal/pusht_pred_c16_1.pt
+[2026-11-27 05:23:54] start pusht_pcal16_c1_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_1.pt
+[2026-11-27 05:35:43] start pusht_pcal16_c2_ro +calib_only=true +calib_seed=2 +calib_episodes=16 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_out=results/ranges/pcal/pusht_pred_c16_2.pt
+[2026-11-27 05:37:56] start pusht_pcal16_c2_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_2.pt
+[2026-11-27 05:47:17] start pusht_pcal16_c3_ro +calib_only=true +calib_seed=3 +calib_episodes=16 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_out=results/ranges/pcal/pusht_pred_c16_3.pt
+[2026-11-27 05:49:30] start pusht_pcal16_c3_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_3.pt
+[2026-11-27 05:58:41] start pusht_pcal16_c4_ro +calib_only=true +calib_seed=4 +calib_episodes=16 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_out=results/ranges/pcal/pusht_pred_c16_4.pt
+[2026-11-27 06:01:11] start pusht_pcal16_c4_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_4.pt
+[2026-11-27 06:10:00] start pusht_pcal16_c5_ro +calib_only=true +calib_seed=5 +calib_episodes=16 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_out=results/ranges/pcal/pusht_pred_c16_5.pt
+[2026-11-27 06:12:17] start pusht_pcal16_c5_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_5.pt
+[2026-11-27 06:21:21] start pusht_pcal16_c6_ro +calib_only=true +calib_seed=6 +calib_episodes=16 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_out=results/ranges/pcal/pusht_pred_c16_6.pt
+[2026-11-27 06:23:46] start pusht_pcal16_c6_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_6.pt
+[2026-11-27 06:36:06] start pusht_pcal16_c7_ro +calib_only=true +calib_seed=7 +calib_episodes=16 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_out=results/ranges/pcal/pusht_pred_c16_7.pt
+[2026-11-27 06:38:31] start pusht_pcal16_c7_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_7.pt
+[2026-11-27 06:50:16] start pusht_pcal16_c8_ro +calib_only=true +calib_seed=8 +calib_episodes=16 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_out=results/ranges/pcal/pusht_pred_c16_8.pt
+[2026-11-27 06:52:41] start pusht_pcal16_c8_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_8.pt
+[2026-11-27 07:13:25] start reacher_fp_smoke eval.num_eval=4
+[2026-11-27 07:13:30] start measure rcs1 rcs1 --ranges results/ranges/enc_w4a4_tworoom.pt --targets fp --steps 4000 --blocks 150 --val_blocks 20 --stride 5 --seed 1 --out lewm_tworoom_realign_s1
+[2026-11-27 07:29:21] start reacher_fp_smoke eval.num_eval=4
+[2026-11-27 07:30:10] start reacher_fp_s42 seed=42
+[2026-11-27 07:37:50] start reacher_fp_s43 seed=43
+[2026-11-27 07:45:35] start reacher_fp_s44 seed=44
+[2026-11-27 07:53:52] start reacher_enc_w4a4_ro_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_out=results/ranges/enc_w4a4_reacher.pt
+[2026-11-27 08:03:33] start reacher_enc_w4a4_ri_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_reacher.pt
+[2026-11-27 08:12:28] start reacher_enc_w4a4_ri_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_reacher.pt
+[2026-11-27 08:21:31] start reacher_pred_w4a4_ro_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_out=results/ranges/pred_w4a4_reacher.pt
+[2026-11-27 08:32:58] start reacher_pred_w4a4_ri_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_reacher.pt
+[2026-11-27 08:44:23] start reacher_pred_w4a4_ri_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_reacher.pt
+[2026-11-27 08:55:26] start reacher_gfp_enc_w4a4_s42 seed=42 +goal_fp=true +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_reacher.pt
+[2026-11-27 09:04:16] start reacher_gfp_enc_w4a4_s43 seed=43 +goal_fp=true +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_reacher.pt
+[2026-11-27 09:12:54] start reacher_gfp_enc_w4a4_s44 seed=44 +goal_fp=true +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_reacher.pt
+[2026-11-27 09:21:43] start reacher_gq_fp_s42 seed=42 +goal_q=true +goal_q_ranges=results/ranges/enc_w4a4_reacher.pt
+[2026-11-27 09:30:21] start reacher_gq_fp_s43 seed=43 +goal_q=true +goal_q_ranges=results/ranges/enc_w4a4_reacher.pt
+[2026-11-27 09:38:47] start reacher_gq_fp_s44 seed=44 +goal_q=true +goal_q_ranges=results/ranges/enc_w4a4_reacher.pt
+[2026-11-27 09:47:55] start measure rra rra --ranges results/ranges/enc_w4a4_reacher.pt --targets q,fp --steps 4000 --blocks 150 --val_blocks 20 --stride 5 --policy lewm_reacher --dataset reacher.h5 --out lewm_reacher_realign
+[2026-11-27 10:08:23] start reacher_re_enc_w4a4_s42 seed=42 policy=lewm_reacher_realign_q +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_reacher.pt
+[2026-11-27 10:16:28] start reacher_re_enc_w4a4_s43 seed=43 policy=lewm_reacher_realign_q +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_reacher.pt
+[2026-11-27 10:24:31] start reacher_re_enc_w4a4_s44 seed=44 policy=lewm_reacher_realign_q +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_reacher.pt
+[2026-11-27 10:32:36] start reacher_rc_enc_w4a4_s42 seed=42 policy=lewm_reacher_realign_fp +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_reacher.pt
+[2026-11-27 10:41:14] start reacher_rc_enc_w4a4_s43 seed=43 policy=lewm_reacher_realign_fp +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_reacher.pt
+[2026-11-27 10:49:46] start reacher_rc_enc_w4a4_s44 seed=44 policy=lewm_reacher_realign_fp +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_reacher.pt
+[2026-11-27 10:58:46] start measure ecal_rc ecal_rc --env reacher --ranges results/ranges/enc_w4a4_reacher.pt --out lewm_reacher_enccal --bs 8
+[2026-11-27 11:30:37] start reacher_ecal_enc_w4a4_s42 seed=42 policy=lewm_reacher_enccal +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_reacher_enccal.pt
+[2026-11-27 11:38:13] start reacher_ecal_enc_w4a4_s43 seed=43 policy=lewm_reacher_enccal +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_reacher_enccal.pt
+[2026-11-27 11:46:01] start reacher_ecal_enc_w4a4_s44 seed=44 policy=lewm_reacher_enccal +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_reacher_enccal.pt
+[2026-11-27 11:53:59] start measure racal_rc racal_rc --ranges results/ranges/lewm_reacher_enccal.pt --wbits 0 --targets q --steps 4000 --blocks 150 --val_blocks 20 --stride 5 --policy lewm_reacher_enccal --dataset reacher.h5 --out lewm_reacher_enccal_realign
+[2026-11-27 12:09:27] start reacher_recal_enc_w4a4_s42 seed=42 policy=lewm_reacher_enccal_realign_q +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_reacher_enccal.pt
+[2026-11-27 12:17:16] start reacher_recal_enc_w4a4_s43 seed=43 policy=lewm_reacher_enccal_realign_q +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_reacher_enccal.pt
+[2026-11-27 12:25:38] start reacher_recal_enc_w4a4_s44 seed=44 policy=lewm_reacher_enccal_realign_q +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_reacher_enccal.pt
+[2026-11-27 12:33:35] start measure pf_rc pf_rc --env reacher --ranges results/ranges/enc_w4a4_reacher.pt --n 128 --k 300
+[2026-11-27 12:35:05] start measure pf_rc_s03 pf_rc_s03 --env reacher --ranges results/ranges/enc_w4a4_reacher.pt --n 128 --k 300 --sigma 0.3
+[2026-11-27 12:36:33] start measure ecal_rc_r ecal_rc_r --env reacher --ranges results/ranges/enc_w4a4_reacher.pt --out lewm_reacher_enccal_r --bs 8 --learn_v 0
+[2026-11-27 13:08:03] start reacher_ecalr_enc_w4a4_s42 seed=42 policy=lewm_reacher_enccal_r +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_reacher_enccal_r.pt
+[2026-11-27 13:16:47] start reacher_ecalr_enc_w4a4_s43 seed=43 policy=lewm_reacher_enccal_r +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_reacher_enccal_r.pt
+[2026-11-27 13:25:30] start reacher_ecalr_enc_w4a4_s44 seed=44 policy=lewm_reacher_enccal_r +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_reacher_enccal_r.pt
+[2026-11-27 13:34:08] start measure ecal_rc_v ecal_rc_v --env reacher --ranges results/ranges/enc_w4a4_reacher.pt --out lewm_reacher_enccal_v --bs 8 --learn_ranges 0
+[2026-11-27 13:37:56] start reacher_ecalv_enc_w4a4_s42 seed=42 policy=lewm_reacher_enccal_v +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_reacher_enccal_v.pt
+[2026-11-27 13:45:37] start reacher_ecalv_enc_w4a4_s43 seed=43 policy=lewm_reacher_enccal_v +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_reacher_enccal_v.pt
+[2026-11-27 13:53:52] start reacher_ecalv_enc_w4a4_s44 seed=44 policy=lewm_reacher_enccal_v +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_reacher_enccal_v.pt
+[2026-11-27 14:02:01] start measure fcal_tr fcal_tr --env tworoom --out lewm_tworoom_fullcal
+[2026-11-27 14:35:51] start fcal_all_w4a4_s42 seed=42 policy=lewm_tworoom_fullcal solver.n_steps=10 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_tworoom_fullcal.pt
+[2026-11-27 14:38:41] start fcal_all_w4a4_s43 seed=43 policy=lewm_tworoom_fullcal solver.n_steps=10 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_tworoom_fullcal.pt
+[2026-11-27 14:41:38] start fcal_all_w4a4_s44 seed=44 policy=lewm_tworoom_fullcal solver.n_steps=10 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_tworoom_fullcal.pt
+[2026-11-27 14:44:29] start reacher_all_w4a4_ro_s42 +quant.wbits=4 +quant.abits=4 +quant.ranges_out=results/ranges/all_w4a4_reacher.pt
+[2026-11-27 14:56:57] start reacher_all_w4a4_ri_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/all_w4a4_reacher.pt
+[2026-11-27 15:08:42] start reacher_all_w4a4_ri_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/all_w4a4_reacher.pt
+[2026-11-27 15:20:18] start measure fcal_rc fcal_rc --env reacher --out lewm_reacher_fullcal
+[2026-11-27 15:54:16] start reacher_fcal_all_w4a4_s42 seed=42 policy=lewm_reacher_fullcal +quant.abits=4 +quant.ranges_in=results/ranges/lewm_reacher_fullcal.pt
+[2026-11-27 16:04:36] start reacher_fcal_all_w4a4_s43 seed=43 policy=lewm_reacher_fullcal +quant.abits=4 +quant.ranges_in=results/ranges/lewm_reacher_fullcal.pt
+[2026-11-27 16:15:34] start reacher_fcal_all_w4a4_s44 seed=44 policy=lewm_reacher_fullcal +quant.abits=4 +quant.ranges_in=results/ranges/lewm_reacher_fullcal.pt
+[2026-11-27 16:26:34] start measure rqa rqa --ranges results/ranges/all_w4a4_reacher.pt --parts encoder,projector --targets q --steps 4000 --blocks 150 --val_blocks 20 --stride 5 --qat 4,4 --policy lewm_reacher --dataset reacher.h5 --out lewm_reacher_qat
+[2026-11-27 16:44:03] start reacher_re_qat_all_s42 seed=42 policy=lewm_reacher_qat_q +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_reacher_qat_q_all.pt
+[2026-11-27 16:54:24] start reacher_re_qat_all_s43 seed=43 policy=lewm_reacher_qat_q +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_reacher_qat_q_all.pt
+[2026-11-27 17:05:01] start reacher_re_qat_all_s44 seed=44 policy=lewm_reacher_qat_q +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_reacher_qat_q_all.pt
+[2026-11-27 17:16:00] start reacher_enc_w4only_s42 seed=42 +quant.wbits=4 +quant.parts=[encoder]
+[2026-11-27 17:23:24] start reacher_enc_w4only_s43 seed=43 +quant.wbits=4 +quant.parts=[encoder]
+[2026-11-27 17:31:06] start reacher_enc_w4only_s44 seed=44 +quant.wbits=4 +quant.parts=[encoder]
+[2026-11-27 17:39:10] start reacher_enc_a4only_ro_s42 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_out=results/ranges/enc_a4_reacher.pt
+[2026-11-27 17:48:00] start reacher_enc_a4only_ri_s43 seed=43 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_a4_reacher.pt
+[2026-11-27 17:56:22] start reacher_enc_a4only_ri_s44 seed=44 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_a4_reacher.pt
+[2026-11-27 18:04:56] start reacher_pcal4_c1_ro +calib_only=true +calib_seed=1 +calib_episodes=4 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_out=results/ranges/pcal/reacher_pred_c4_1.pt
+[2026-11-27 18:05:37] start reacher_pcal4_c1_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/reacher_pred_c4_1.pt
+[2026-11-27 18:16:15] start reacher_pcal4_c2_ro +calib_only=true +calib_seed=2 +calib_episodes=4 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_out=results/ranges/pcal/reacher_pred_c4_2.pt
+[2026-11-27 18:17:15] start reacher_pcal4_c2_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/reacher_pred_c4_2.pt
+[2026-11-27 18:28:09] start reacher_pcal4_c3_ro +calib_only=true +calib_seed=3 +calib_episodes=4 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_out=results/ranges/pcal/reacher_pred_c4_3.pt
+[2026-11-27 18:29:08] start reacher_pcal4_c3_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/reacher_pred_c4_3.pt
+[2026-11-27 18:39:10] start reacher_pcal4_c4_ro +calib_only=true +calib_seed=4 +calib_episodes=4 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_out=results/ranges/pcal/reacher_pred_c4_4.pt
+[2026-11-27 18:40:03] start reacher_pcal4_c4_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/reacher_pred_c4_4.pt
+[2026-11-27 18:50:36] start reacher_pcal4_c5_ro +calib_only=true +calib_seed=5 +calib_episodes=4 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_out=results/ranges/pcal/reacher_pred_c4_5.pt
+[2026-11-27 18:51:29] start reacher_pcal4_c5_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/reacher_pred_c4_5.pt
+[2026-11-27 19:01:43] start reacher_pcal4_c6_ro +calib_only=true +calib_seed=6 +calib_episodes=4 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_out=results/ranges/pcal/reacher_pred_c4_6.pt
+[2026-11-27 19:02:36] start reacher_pcal4_c6_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/reacher_pred_c4_6.pt
+[2026-11-27 19:13:15] start reacher_pcal4_c7_ro +calib_only=true +calib_seed=7 +calib_episodes=4 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_out=results/ranges/pcal/reacher_pred_c4_7.pt
+[2026-11-27 19:14:08] start reacher_pcal4_c7_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/reacher_pred_c4_7.pt
+[2026-11-27 19:24:24] start reacher_pcal4_c8_ro +calib_only=true +calib_seed=8 +calib_episodes=4 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_out=results/ranges/pcal/reacher_pred_c4_8.pt
+[2026-11-27 19:25:24] start reacher_pcal4_c8_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/reacher_pred_c4_8.pt
+[2026-11-27 19:36:04] start measure fcal_tr_attn fcal_tr_attn --env tworoom --out lewm_tworoom_fullcal_attn --attn_bits 4
+[2026-11-27 20:11:40] start fcalattn_all_w4a4_s42 seed=42 policy=lewm_tworoom_fullcal_attn solver.n_steps=10 +quant.abits=4 +quant.attn_bits=4 +quant.ranges_in=results/ranges/lewm_tworoom_fullcal_attn.pt
+[2026-11-27 20:15:17] start fcalattn_all_w4a4_s43 seed=43 policy=lewm_tworoom_fullcal_attn solver.n_steps=10 +quant.abits=4 +quant.attn_bits=4 +quant.ranges_in=results/ranges/lewm_tworoom_fullcal_attn.pt
+[2026-11-27 20:18:55] start fcalattn_all_w4a4_s44 seed=44 policy=lewm_tworoom_fullcal_attn solver.n_steps=10 +quant.abits=4 +quant.attn_bits=4 +quant.ranges_in=results/ranges/lewm_tworoom_fullcal_attn.pt
+[2026-11-27 20:22:18] start all_w3a3_n10_s43 seed=43 solver.n_steps=10 +quant.wbits=3 +quant.abits=3
+[2026-11-27 20:26:27] start all_w3a3_n10_s44 seed=44 solver.n_steps=10 +quant.wbits=3 +quant.abits=3
+[2026-11-27 20:30:37] start measure fcal_tr_w3a3 fcal_tr_w3a3 --env tworoom --out lewm_tworoom_fullcal_w3a3 --wbits 3 --abits 3
+[2026-11-27 21:04:30] start fcal3_all_w3a3_s42 seed=42 policy=lewm_tworoom_fullcal_w3a3 solver.n_steps=10 +quant.abits=3 +quant.ranges_in=results/ranges/lewm_tworoom_fullcal_w3a3.pt
+[2026-11-27 21:07:39] start fcal3_all_w3a3_s43 seed=43 policy=lewm_tworoom_fullcal_w3a3 solver.n_steps=10 +quant.abits=3 +quant.ranges_in=results/ranges/lewm_tworoom_fullcal_w3a3.pt
+[2026-11-27 21:10:58] start fcal3_all_w3a3_s44 seed=44 policy=lewm_tworoom_fullcal_w3a3 solver.n_steps=10 +quant.abits=3 +quant.ranges_in=results/ranges/lewm_tworoom_fullcal_w3a3.pt
+[2026-11-27 21:20:08] start pusht_pcalfix_a8_c4_7_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.a8_names=[adaLN_modulation]
+[2026-11-27 21:28:41] start pusht_pcalfix_clip_c4_7_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.clip_hi={adaLN_modulation:7.12}
+[2026-11-27 21:36:54] start pusht_pcalfix_a8_c16_1_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_1.pt +quant.a8_names=[adaLN_modulation]
+[2026-11-27 21:45:29] start pusht_pcalfix_clip_c16_1_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_1.pt +quant.clip_hi={adaLN_modulation:7.12}
+[2026-11-27 21:54:11] start pusht_pcalfix_a8_c16_6_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_6.pt +quant.a8_names=[adaLN_modulation]
+[2026-11-27 22:02:32] start pusht_pcalfix_clip_c16_6_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_6.pt +quant.clip_hi={adaLN_modulation:7.12}
+[2026-11-27 22:11:29] start pusht_pcalfix_a8_c16_7_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_7.pt +quant.a8_names=[adaLN_modulation]
+[2026-11-27 22:20:26] start pusht_pcalfix_clip_c16_7_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_7.pt +quant.clip_hi={adaLN_modulation:7.12}
+[2026-11-27 22:29:08] start pusht_pcalfix_a8_c4_1_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_1.pt +quant.a8_names=[adaLN_modulation]
+[2026-11-27 22:37:35] start pusht_pcalfix_a8_c16_4_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_4.pt +quant.a8_names=[adaLN_modulation]
+[2026-11-27 22:46:39] start measure fcal_pt fcal_pt --env pusht --out lewm_pusht_fullcal
+[2026-11-27 23:20:32] start pusht_fcal_all_w4a4_s42 seed=42 policy=lewm_pusht_fullcal +quant.abits=4 +quant.ranges_in=results/ranges/lewm_pusht_fullcal.pt
+[2026-11-27 23:30:53] start pusht_fcal_all_w4a4_s43 seed=43 policy=lewm_pusht_fullcal +quant.abits=4 +quant.ranges_in=results/ranges/lewm_pusht_fullcal.pt
+[2026-11-27 23:41:01] start pusht_fcal_all_w4a4_s44 seed=44 policy=lewm_pusht_fullcal +quant.abits=4 +quant.ranges_in=results/ranges/lewm_pusht_fullcal.pt
+[2026-11-27 23:51:34] start rcs1_enc_w4a4_s42 seed=42 policy=lewm_tworoom_realign_s1_fp solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-27 23:53:47] start pusht_fcala8_all_w4a4_s42 seed=42 policy=lewm_pusht_fullcal +quant.abits=4 +quant.ranges_in=results/ranges/lewm_pusht_fullcal.pt +quant.a8_names=[adaLN_modulation]
+[2026-11-28 00:04:20] start pusht_fcala8_all_w4a4_s43 seed=43 policy=lewm_pusht_fullcal +quant.abits=4 +quant.ranges_in=results/ranges/lewm_pusht_fullcal.pt +quant.a8_names=[adaLN_modulation]
+[2026-11-28 00:14:26] start pusht_fcala8_all_w4a4_s44 seed=44 policy=lewm_pusht_fullcal +quant.abits=4 +quant.ranges_in=results/ranges/lewm_pusht_fullcal.pt +quant.a8_names=[adaLN_modulation]
+[2026-11-28 00:25:20] start fcala8_all_w4a4_s42 seed=42 policy=lewm_tworoom_fullcal solver.n_steps=10 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_tworoom_fullcal.pt +quant.a8_names=[adaLN_modulation]
+[2026-11-28 00:28:05] start fcala8_all_w4a4_s43 seed=43 policy=lewm_tworoom_fullcal solver.n_steps=10 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_tworoom_fullcal.pt +quant.a8_names=[adaLN_modulation]
+[2026-11-28 00:30:57] start fcala8_all_w4a4_s44 seed=44 policy=lewm_tworoom_fullcal solver.n_steps=10 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_tworoom_fullcal.pt +quant.a8_names=[adaLN_modulation]
+[2026-11-28 00:33:50] start rcs1_enc_w4a4_s43 seed=43 policy=lewm_tworoom_realign_s1_fp solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-28 00:36:13] start rcs1_enc_w4a4_s44 seed=44 policy=lewm_tworoom_realign_s1_fp solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-28 00:38:22] start measure rcs2 rcs2 --ranges results/ranges/enc_w4a4_tworoom.pt --targets fp --steps 4000 --blocks 150 --val_blocks 20 --stride 5 --seed 2 --out lewm_tworoom_realign_s2
+[2026-11-28 00:53:45] start rcs2_enc_w4a4_s42 seed=42 policy=lewm_tworoom_realign_s2_fp solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-28 00:55:54] start rcs2_enc_w4a4_s43 seed=43 policy=lewm_tworoom_realign_s2_fp solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-28 00:58:18] start rcs2_enc_w4a4_s44 seed=44 policy=lewm_tworoom_realign_s2_fp solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-28 01:00:29] start measure qas1 qas1 --ranges results/ranges/all_w4a4_tworoom.pt --parts encoder,projector --targets q,fp --steps 4000 --blocks 150 --val_blocks 20 --stride 5 --qat 4,4 --seed 1 --out lewm_tworoom_qat_s1
+[2026-11-28 01:24:55] start re_qats1_all_s42 seed=42 policy=lewm_tworoom_qat_s1_q solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_tworoom_qat_s1_q_all.pt
+[2026-11-28 01:27:31] start re_qats1_all_s43 seed=43 policy=lewm_tworoom_qat_s1_q solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_tworoom_qat_s1_q_all.pt
+[2026-11-28 01:30:08] start re_qats1_all_s44 seed=44 policy=lewm_tworoom_qat_s1_q solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_tworoom_qat_s1_q_all.pt
+[2026-11-28 01:32:42] start rc_qats1_all_s42 seed=42 policy=lewm_tworoom_qat_s1_fp solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_tworoom_qat_s1_fp_all.pt
+[2026-11-28 01:35:36] start rc_qats1_all_s43 seed=43 policy=lewm_tworoom_qat_s1_fp solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_tworoom_qat_s1_fp_all.pt
+[2026-11-28 01:38:41] start rc_qats1_all_s44 seed=44 policy=lewm_tworoom_qat_s1_fp solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_tworoom_qat_s1_fp_all.pt
+[2026-11-28 01:41:30] start measure qas2 qas2 --ranges results/ranges/all_w4a4_tworoom.pt --parts encoder,projector --targets q,fp --steps 4000 --blocks 150 --val_blocks 20 --stride 5 --qat 4,4 --seed 2 --out lewm_tworoom_qat_s2
+[2026-11-28 02:06:02] start re_qats2_all_s42 seed=42 policy=lewm_tworoom_qat_s2_q solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_tworoom_qat_s2_q_all.pt
+[2026-11-28 02:08:43] start re_qats2_all_s43 seed=43 policy=lewm_tworoom_qat_s2_q solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_tworoom_qat_s2_q_all.pt
+[2026-11-28 02:11:20] start re_qats2_all_s44 seed=44 policy=lewm_tworoom_qat_s2_q solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_tworoom_qat_s2_q_all.pt
+[2026-11-28 02:14:01] start rc_qats2_all_s42 seed=42 policy=lewm_tworoom_qat_s2_fp solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_tworoom_qat_s2_fp_all.pt
+[2026-11-28 02:16:55] start rc_qats2_all_s43 seed=43 policy=lewm_tworoom_qat_s2_fp solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_tworoom_qat_s2_fp_all.pt
+[2026-11-28 02:20:08] start rc_qats2_all_s44 seed=44 policy=lewm_tworoom_qat_s2_fp solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_tworoom_qat_s2_fp_all.pt
+[2026-11-28 02:23:58] start tcal4_c1_ro solver.n_steps=10 +calib_only=true +calib_seed=1 +calib_episodes=4 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_out=results/ranges/pcal/tworoom_enc_c4_1.pt
+[2026-11-28 02:24:17] start tcal4_c1_s42 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/pcal/tworoom_enc_c4_1.pt
+[2026-11-28 02:26:36] start tcal4_c2_ro solver.n_steps=10 +calib_only=true +calib_seed=2 +calib_episodes=4 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_out=results/ranges/pcal/tworoom_enc_c4_2.pt
+[2026-11-28 02:26:55] start tcal4_c2_s42 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/pcal/tworoom_enc_c4_2.pt
+[2026-11-28 02:29:14] start tcal4_c3_ro solver.n_steps=10 +calib_only=true +calib_seed=3 +calib_episodes=4 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_out=results/ranges/pcal/tworoom_enc_c4_3.pt
+[2026-11-28 02:29:33] start tcal4_c3_s42 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/pcal/tworoom_enc_c4_3.pt
+[2026-11-28 02:31:52] start tcal4_c4_ro solver.n_steps=10 +calib_only=true +calib_seed=4 +calib_episodes=4 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_out=results/ranges/pcal/tworoom_enc_c4_4.pt
+[2026-11-28 02:32:11] start tcal4_c4_s42 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/pcal/tworoom_enc_c4_4.pt
+[2026-11-28 02:34:30] start tcal4_c5_ro solver.n_steps=10 +calib_only=true +calib_seed=5 +calib_episodes=4 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_out=results/ranges/pcal/tworoom_enc_c4_5.pt
+[2026-11-28 02:34:48] start tcal4_c5_s42 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/pcal/tworoom_enc_c4_5.pt
+[2026-11-28 02:37:00] start tcal4_c6_ro solver.n_steps=10 +calib_only=true +calib_seed=6 +calib_episodes=4 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_out=results/ranges/pcal/tworoom_enc_c4_6.pt
+[2026-11-28 02:37:19] start tcal4_c6_s42 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/pcal/tworoom_enc_c4_6.pt
+[2026-11-28 02:39:44] start tcal4_c7_ro solver.n_steps=10 +calib_only=true +calib_seed=7 +calib_episodes=4 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_out=results/ranges/pcal/tworoom_enc_c4_7.pt
+[2026-11-28 02:40:03] start tcal4_c7_s42 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/pcal/tworoom_enc_c4_7.pt
+[2026-11-28 02:42:20] start tcal4_c8_ro solver.n_steps=10 +calib_only=true +calib_seed=8 +calib_episodes=4 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_out=results/ranges/pcal/tworoom_enc_c4_8.pt
+[2026-11-28 02:42:40] start tcal4_c8_s42 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/pcal/tworoom_enc_c4_8.pt
+[2026-11-28 02:44:59] start measure fcalseq_tr fcalseq_tr --env tworoom --out lewm_tworoom_fullcal_seq --seq 1
+[2026-11-28 03:20:26] start fcalseq_all_w4a4_s42 seed=42 policy=lewm_tworoom_fullcal_seq solver.n_steps=10 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_tworoom_fullcal_seq.pt
+[2026-11-28 03:23:13] start fcalseq_all_w4a4_s43 seed=43 policy=lewm_tworoom_fullcal_seq solver.n_steps=10 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_tworoom_fullcal_seq.pt
+[2026-11-28 03:26:11] start fcalseq_all_w4a4_s44 seed=44 policy=lewm_tworoom_fullcal_seq solver.n_steps=10 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_tworoom_fullcal_seq.pt
+[2026-11-28 03:28:55] start measure fcalseq_pt fcalseq_pt --env pusht --out lewm_pusht_fullcal_seq --seq 1
+[2026-11-28 04:04:23] start pusht_fcalseq_all_w4a4_s42 seed=42 policy=lewm_pusht_fullcal_seq +quant.abits=4 +quant.ranges_in=results/ranges/lewm_pusht_fullcal_seq.pt
+[2026-11-28 04:15:09] start pusht_fcalseq_all_w4a4_s43 seed=43 policy=lewm_pusht_fullcal_seq +quant.abits=4 +quant.ranges_in=results/ranges/lewm_pusht_fullcal_seq.pt
+[2026-11-28 04:26:17] start pusht_fcalseq_all_w4a4_s44 seed=44 policy=lewm_pusht_fullcal_seq +quant.abits=4 +quant.ranges_in=results/ranges/lewm_pusht_fullcal_seq.pt
+[2026-11-28 04:37:26] start pusht_encproj_w4a4_ro_s42 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder,projector] +quant.ranges_out=results/ranges/encproj_w4a4_pusht.pt
+[2026-11-28 04:46:35] start measure pqa pqa --ranges results/ranges/encproj_w4a4_pusht.pt --parts encoder,projector --targets q --steps 4000 --blocks 150 --val_blocks 20 --stride 5 --qat 4,4 --policy lewm_pusht --dataset pusht_expert_train.h5 --out lewm_pusht_qat
+[2026-11-28 05:04:03] start pusht_re_qat_all_s42 seed=42 policy=lewm_pusht_qat_q +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_pusht_qat_q_all.pt
+[2026-11-28 05:14:35] start pusht_re_qat_all_s43 seed=43 policy=lewm_pusht_qat_q +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_pusht_qat_q_all.pt
+[2026-11-28 05:26:14] start pusht_re_qat_all_s44 seed=44 policy=lewm_pusht_qat_q +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_pusht_qat_q_all.pt
+[2026-11-28 05:37:00] start pusht_pcal4_c7_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt
+[2026-11-28 05:49:20] start pusht_pcalfix_a8_c4_7_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.a8_names=[adaLN_modulation]
+[2026-11-28 05:58:47] start pusht_pcal4_c7_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt
+[2026-11-28 06:10:28] start pusht_pcalfix_a8_c4_7_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.a8_names=[adaLN_modulation]
+[2026-11-28 06:19:40] start pusht_pcal16_c1_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_1.pt
+[2026-11-28 06:31:51] start pusht_pcalfix_a8_c16_1_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_1.pt +quant.a8_names=[adaLN_modulation]
+[2026-11-28 06:41:20] start pusht_pcal16_c1_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_1.pt
+[2026-11-28 06:52:56] start pusht_pcalfix_a8_c16_1_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_1.pt +quant.a8_names=[adaLN_modulation]
+[2026-11-28 07:01:54] start pusht_reqata8_all_s42 seed=42 policy=lewm_pusht_qat_q +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_pusht_qat_q_all.pt +quant.a8_names=[adaLN_modulation]
+[2026-11-28 07:12:48] start pusht_reqata8_all_s43 seed=43 policy=lewm_pusht_qat_q +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_pusht_qat_q_all.pt +quant.a8_names=[adaLN_modulation]
+[2026-11-28 07:23:57] start pusht_reqata8_all_s44 seed=44 policy=lewm_pusht_qat_q +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_pusht_qat_q_all.pt +quant.a8_names=[adaLN_modulation]
+[2026-11-28 07:34:27] start pusht_allfcp_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder,predictor,projector,pred_proj] +quant.ranges_in=results/ranges/encpred_w4a4_pusht.pt +quant.fp_names=[adaLN_modulation]
+[2026-11-28 07:46:01] start pusht_allfcp_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder,predictor,projector,pred_proj] +quant.ranges_in=results/ranges/encpred_w4a4_pusht.pt +quant.fp_names=[adaLN_modulation]
+[2026-11-28 07:57:56] start pusht_allfcp_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder,predictor,projector,pred_proj] +quant.ranges_in=results/ranges/encpred_w4a4_pusht.pt +quant.fp_names=[adaLN_modulation]
+[2026-11-28 08:09:35] start pusht_reqatcp_all_s42 seed=42 policy=lewm_pusht_qat_q +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder,predictor,projector,pred_proj] +quant.ranges_in=results/ranges/lewm_pusht_qat_q_all.pt +quant.fp_names=[adaLN_modulation]
+[2026-11-28 08:20:42] start pusht_reqatcp_all_s43 seed=43 policy=lewm_pusht_qat_q +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder,predictor,projector,pred_proj] +quant.ranges_in=results/ranges/lewm_pusht_qat_q_all.pt +quant.fp_names=[adaLN_modulation]
+[2026-11-28 08:31:43] start pusht_reqatcp_all_s44 seed=44 policy=lewm_pusht_qat_q +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder,predictor,projector,pred_proj] +quant.ranges_in=results/ranges/lewm_pusht_qat_q_all.pt +quant.fp_names=[adaLN_modulation]
+[2026-11-28 11:57:47] start pusht_fcal_adareset_s42 seed=42 policy=lewm_pusht_fullcal +quant.abits=4 +quant.ranges_in=results/ranges/lewm_pusht_fullcal_ada712.pt
+[2026-11-28 12:08:49] start pusht_fcal_adareset_s43 seed=43 policy=lewm_pusht_fullcal +quant.abits=4 +quant.ranges_in=results/ranges/lewm_pusht_fullcal_ada712.pt
+[2026-11-28 12:19:35] start pusht_fcal_adareset_s44 seed=44 policy=lewm_pusht_fullcal +quant.abits=4 +quant.ranges_in=results/ranges/lewm_pusht_fullcal_ada712.pt
+[2026-11-28 12:29:36] start pusht_qat_adareset_s42 seed=42 policy=lewm_pusht_qat_q +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_pusht_qat_q_all_ada712.pt
+[2026-11-28 12:40:00] start pusht_qat_adareset_s43 seed=43 policy=lewm_pusht_qat_q +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_pusht_qat_q_all_ada712.pt
+[2026-11-28 12:51:25] start pusht_qat_adareset_s44 seed=44 policy=lewm_pusht_qat_q +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_pusht_qat_q_all_ada712.pt
+[2026-11-28 13:01:42] start fp_n30_s43 seed=43
+[2026-11-28 13:07:53] start fp_n30_s44 seed=44
+[2026-11-28 13:13:16] start gfp_enc_w4a4_n30_s42 seed=42 +goal_fp=true solver.n_steps=30 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-28 13:19:06] start gfp_enc_w4a4_n30_s43 seed=43 +goal_fp=true solver.n_steps=30 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-28 13:25:11] start gfp_enc_w4a4_n30_s44 seed=44 +goal_fp=true solver.n_steps=30 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-28 13:31:12] start gq_fp_n30_s42 seed=42 +goal_q=true +goal_q_ranges=results/ranges/enc_w4a4_tworoom.pt solver.n_steps=30
+[2026-11-28 13:38:23] start gq_fp_n30_s43 seed=43 +goal_q=true +goal_q_ranges=results/ranges/enc_w4a4_tworoom.pt solver.n_steps=30
+[2026-11-28 13:45:17] start gq_fp_n30_s44 seed=44 +goal_q=true +goal_q_ranges=results/ranges/enc_w4a4_tworoom.pt solver.n_steps=30
+[2026-11-28 13:51:33] start fcal_ada712_s42 seed=42 policy=lewm_tworoom_fullcal solver.n_steps=10 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_tworoom_fullcal_ada712.pt
+[2026-11-28 13:54:24] start fcal_ada712_s43 seed=43 policy=lewm_tworoom_fullcal solver.n_steps=10 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_tworoom_fullcal_ada712.pt
+[2026-11-28 13:57:19] start fcal_ada712_s44 seed=44 policy=lewm_tworoom_fullcal solver.n_steps=10 +quant.abits=4 +quant.ranges_in=results/ranges/lewm_tworoom_fullcal_ada712.pt
+[2026-11-28 14:00:08] start encblk_0to5_n10_s42 seed=42 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.enc_blocks=[0,1,2,3,4,5] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-28 14:02:12] start encblk_0to5_n10_s43 seed=43 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.enc_blocks=[0,1,2,3,4,5] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-28 14:04:25] start encblk_0to5_n10_s44 seed=44 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.enc_blocks=[0,1,2,3,4,5] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-28 14:06:34] start extra zp3_clip src/zp_fidelity3.py --n 64 --k 128
+[2026-11-28 14:09:23] start extra pfk_tr src/path_fidelity_k.py pfk_tr --env tworoom --ranges results/ranges/enc_w4a4_tworoom.pt --n 128 --k 300
+[2026-11-28 14:12:05] start extra pfk_pt src/path_fidelity_k.py pfk_pt --env pusht --ranges results/ranges/enc_w4a4_pusht.pt --n 128 --k 300
+[2026-11-28 14:14:49] start pusht_pred_negzero_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.neg_zero_names=[adaLN_modulation]
+[2026-11-28 14:26:48] start pusht_pred_negzero_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.neg_zero_names=[adaLN_modulation]
+[2026-11-28 14:39:19] start pusht_pred_negzero_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.neg_zero_names=[adaLN_modulation]
+[2026-11-28 14:51:28] start pusht_pcal_c4_7_bc_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.bc_names=[adaLN_modulation]
+[2026-11-28 15:01:18] start pusht_pcal_c4_7_bc_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.bc_names=[adaLN_modulation]
+[2026-11-28 15:12:04] start pusht_pcal_c4_7_bc_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.bc_names=[adaLN_modulation]
+[2026-11-28 15:22:19] start pred_negzero_n10_s42 seed=42 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.neg_zero_names=[adaLN_modulation]
+[2026-11-28 15:25:09] start pred_negzero_n10_s43 seed=43 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.neg_zero_names=[adaLN_modulation]
+[2026-11-28 15:28:07] start pred_negzero_n10_s44 seed=44 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.neg_zero_names=[adaLN_modulation]
+[2026-11-28 15:30:58] start pusht_enc_w4a3_cal seed=42 +quant.wbits=4 +quant.abits=3 +quant.parts=[encoder] +calib_only=true +quant.ranges_out=results/ranges/enc_w4a3_pusht.pt
+[2026-11-28 15:31:56] start measure ecal_a3_probe ecal_a3_probe --env pusht --ranges results/ranges/enc_w4a3_pusht.pt --abits 3 --steps 1 --out lewm_pusht_enccal_a3probe --bs 8
+[2026-11-28 15:32:42] start pusht_rb_enc_w4a3_s42 seed=42 +quant.wbits=4 +quant.abits=3 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a3_pusht.pt
+[2026-11-28 15:42:02] start pusht_rb_enc_w4a3_s43 seed=43 +quant.wbits=4 +quant.abits=3 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a3_pusht.pt
+[2026-11-28 15:51:43] start pusht_rb_enc_w4a3_s44 seed=44 +quant.wbits=4 +quant.abits=3 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a3_pusht.pt
+[2026-11-28 16:01:30] start measure pra_a3 pra_a3 --ranges results/ranges/enc_w4a3_pusht.pt --abits 3 --targets q,fp --steps 4000 --blocks 150 --val_blocks 20 --stride 5 --policy lewm_pusht --dataset pusht_expert_train.h5 --out lewm_pusht_realign_a3
+[2026-11-28 16:22:00] start pusht_re_enc_w4a3_s42 seed=42 policy=lewm_pusht_realign_a3_q +quant.wbits=4 +quant.abits=3 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a3_pusht.pt
+[2026-11-28 16:31:25] start pusht_re_enc_w4a3_s43 seed=43 policy=lewm_pusht_realign_a3_q +quant.wbits=4 +quant.abits=3 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a3_pusht.pt
+[2026-11-28 16:40:54] start pusht_re_enc_w4a3_s44 seed=44 policy=lewm_pusht_realign_a3_q +quant.wbits=4 +quant.abits=3 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a3_pusht.pt
+[2026-11-28 16:50:16] start pusht_rc_enc_w4a3_s42 seed=42 policy=lewm_pusht_realign_a3_fp +quant.wbits=4 +quant.abits=3 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a3_pusht.pt
+[2026-11-28 16:59:52] start pusht_rc_enc_w4a3_s43 seed=43 policy=lewm_pusht_realign_a3_fp +quant.wbits=4 +quant.abits=3 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a3_pusht.pt
+[2026-11-28 17:09:56] start pusht_rc_enc_w4a3_s44 seed=44 policy=lewm_pusht_realign_a3_fp +quant.wbits=4 +quant.abits=3 +quant.parts=[encoder] +quant.ranges_in=results/ranges/enc_w4a3_pusht.pt
+[2026-11-28 17:19:37] start extra pb_pusht_a3 src/probe_ab.py pb_pusht_a3 --env pusht --ranges results/ranges/enc_w4a3_pusht.pt --abits 3
+[2026-11-28 17:22:46] start pusht_fp_hist3_s42 seed=42 +plan_config.history_len=3
+[2026-11-28 17:29:03] start pusht_fp_hist3_s43 seed=43 +plan_config.history_len=3
+[2026-11-28 17:35:12] start extra modshift_pt src/mod_shift.py --env pusht --n 64 --k 128
+[2026-11-28 17:35:24] start extra modshift_tr src/mod_shift.py --env tworoom --n 64 --k 128
+[2026-11-28 17:35:35] start pusht_pred_mlpneg_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.neg_zero_names=[mlp.net.4]
+[2026-11-28 17:46:46] start pusht_pred_mlpneg_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.neg_zero_names=[mlp.net.4]
+[2026-11-28 17:58:29] start pusht_pred_mlpneg_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.neg_zero_names=[mlp.net.4]
+[2026-11-28 18:09:42] start pusht_pcal_c16_1_bc_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_1.pt +quant.bc_names=[adaLN_modulation]
+[2026-11-28 18:20:34] start pusht_pcal_c16_1_bc_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_1.pt +quant.bc_names=[adaLN_modulation]
+[2026-11-28 18:31:00] start pusht_pcalbc_c4_1_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_1.pt +quant.bc_names=[adaLN_modulation]
+[2026-11-28 18:41:01] start pusht_pcalbc_c4_2_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_2.pt +quant.bc_names=[adaLN_modulation]
+[2026-11-28 18:50:09] start pusht_pcalbc_c4_3_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_3.pt +quant.bc_names=[adaLN_modulation]
+[2026-11-28 18:59:18] start pusht_pcalbc_c4_4_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_4.pt +quant.bc_names=[adaLN_modulation]
+[2026-11-28 19:08:49] start pusht_pcalbc_c4_5_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_5.pt +quant.bc_names=[adaLN_modulation]
+[2026-11-28 19:18:28] start pusht_pcalbc_c4_6_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_6.pt +quant.bc_names=[adaLN_modulation]
+[2026-11-28 19:27:21] start pusht_pcalbc_c4_8_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_8.pt +quant.bc_names=[adaLN_modulation]
+[2026-11-28 19:36:37] start pusht_pcalbc_c16_1_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_1.pt +quant.bc_names=[adaLN_modulation]
+[2026-11-28 19:46:17] start pusht_pcalbc_c16_2_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_2.pt +quant.bc_names=[adaLN_modulation]
+[2026-11-28 19:55:33] start pusht_pcalbc_c16_3_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_3.pt +quant.bc_names=[adaLN_modulation]
+[2026-11-28 20:04:43] start pusht_pcalbc_c16_4_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_4.pt +quant.bc_names=[adaLN_modulation]
+[2026-11-28 20:14:14] start pusht_pcalbc_c16_5_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_5.pt +quant.bc_names=[adaLN_modulation]
+[2026-11-28 20:23:53] start pusht_pcalbc_c16_6_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_6.pt +quant.bc_names=[adaLN_modulation]
+[2026-11-28 20:33:47] start pusht_pcalbc_c16_7_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_7.pt +quant.bc_names=[adaLN_modulation]
+[2026-11-28 20:43:26] start pusht_pcalbc_c16_8_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_8.pt +quant.bc_names=[adaLN_modulation]
+[2026-11-28 20:52:05] start pusht_ladder_ep_s42 seed=42 policy=lewm_pusht_enccal +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder,predictor] +quant.wskip_prefix=[encoder.] +quant.ranges_in=results/ranges/lewm_pusht_enccal_pred.pt
+[2026-11-28 21:01:25] start pusht_ladder_ep_s43 seed=43 policy=lewm_pusht_enccal +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder,predictor] +quant.wskip_prefix=[encoder.] +quant.ranges_in=results/ranges/lewm_pusht_enccal_pred.pt
+[2026-11-28 21:10:35] start pusht_ladder_ep_s44 seed=44 policy=lewm_pusht_enccal +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder,predictor] +quant.wskip_prefix=[encoder.] +quant.ranges_in=results/ranges/lewm_pusht_enccal_pred.pt
+[2026-11-28 21:20:08] start pusht_ladder_epj_s42 seed=42 policy=lewm_pusht_enccal +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder,predictor,projector] +quant.wskip_prefix=[encoder.] +quant.ranges_in=results/ranges/lewm_pusht_enccal_pred.pt
+[2026-11-28 21:30:47] start pusht_ladder_epj_s43 seed=43 policy=lewm_pusht_enccal +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder,predictor,projector] +quant.wskip_prefix=[encoder.] +quant.ranges_in=results/ranges/lewm_pusht_enccal_pred.pt
+[2026-11-28 21:41:31] start pusht_ladder_epj_s44 seed=44 policy=lewm_pusht_enccal +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder,predictor,projector] +quant.wskip_prefix=[encoder.] +quant.ranges_in=results/ranges/lewm_pusht_enccal_pred.pt
+[2026-11-28 21:51:46] start pusht_ladder_epjp_s42 seed=42 policy=lewm_pusht_enccal +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder,predictor,projector,pred_proj] +quant.wskip_prefix=[encoder.] +quant.ranges_in=results/ranges/lewm_pusht_enccal_pred.pt
+[2026-11-28 22:02:20] start pusht_ladder_epjp_s43 seed=43 policy=lewm_pusht_enccal +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder,predictor,projector,pred_proj] +quant.wskip_prefix=[encoder.] +quant.ranges_in=results/ranges/lewm_pusht_enccal_pred.pt
+[2026-11-28 22:13:11] start pusht_ladder_epjp_s44 seed=44 policy=lewm_pusht_enccal +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder,predictor,projector,pred_proj] +quant.wskip_prefix=[encoder.] +quant.ranges_in=results/ranges/lewm_pusht_enccal_pred.pt
+[2026-11-28 22:23:39] start pusht_ladder_all_s42 seed=42 policy=lewm_pusht_enccal +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder,predictor,projector,pred_proj,action_encoder] +quant.wskip_prefix=[encoder.] +quant.ranges_in=results/ranges/lewm_pusht_enccal_pred.pt
+[2026-11-28 22:34:47] start pusht_ladder_all_s43 seed=43 policy=lewm_pusht_enccal +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder,predictor,projector,pred_proj,action_encoder] +quant.wskip_prefix=[encoder.] +quant.ranges_in=results/ranges/lewm_pusht_enccal_pred.pt
+[2026-11-28 22:46:26] start pusht_ladder_all_s44 seed=44 policy=lewm_pusht_enccal +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder,predictor,projector,pred_proj,action_encoder] +quant.wskip_prefix=[encoder.] +quant.ranges_in=results/ranges/lewm_pusht_enccal_pred.pt
+[2026-11-29 00:15:43] start pusht_ladder_all_a8small_s42 seed=42 policy=lewm_pusht_enccal +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder,predictor,projector,pred_proj,action_encoder] +quant.wskip_prefix=[encoder.] +quant.ranges_in=results/ranges/lewm_pusht_enccal_pred.pt +quant.a8_names=[projector.,pred_proj.,action_encoder.]
+[2026-11-29 00:26:21] start pusht_ladder_all_a8small_s43 seed=43 policy=lewm_pusht_enccal +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder,predictor,projector,pred_proj,action_encoder] +quant.wskip_prefix=[encoder.] +quant.ranges_in=results/ranges/lewm_pusht_enccal_pred.pt +quant.a8_names=[projector.,pred_proj.,action_encoder.]
+[2026-11-29 00:37:00] start pusht_ladder_all_a8small_s44 seed=44 policy=lewm_pusht_enccal +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder,predictor,projector,pred_proj,action_encoder] +quant.wskip_prefix=[encoder.] +quant.ranges_in=results/ranges/lewm_pusht_enccal_pred.pt +quant.a8_names=[projector.,pred_proj.,action_encoder.]
+[2026-11-29 00:47:31] start encblk_6to11_n10_s42 seed=42 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.enc_blocks=[6,7,8,9,10,11] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-29 00:49:40] start encblk_6to11_n10_s43 seed=43 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.enc_blocks=[6,7,8,9,10,11] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-29 00:51:51] start encblk_6to11_n10_s44 seed=44 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder] +quant.enc_blocks=[6,7,8,9,10,11] +quant.ranges_in=results/ranges/enc_w4a4_tworoom.pt
+[2026-11-29 00:54:01] start pusht_pcalclip75_c4_7_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.clip_hi={adaLN_modulation:7.5}
+[2026-11-29 01:03:21] start pusht_pcalclip75_c16_1_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_1.pt +quant.clip_hi={adaLN_modulation:7.5}
+[2026-11-29 01:12:44] start pusht_pcalclip75_c16_6_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_6.pt +quant.clip_hi={adaLN_modulation:7.5}
+[2026-11-29 01:21:57] start pusht_pcalclip75_c16_7_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_7.pt +quant.clip_hi={adaLN_modulation:7.5}
+[2026-11-29 02:21:08] start pusht_ladder_all_wfpsmall_s42 seed=42 policy=lewm_pusht_enccal +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder,predictor,projector,pred_proj,action_encoder] +quant.wskip_prefix=[encoder.,projector.,pred_proj.,action_encoder.] +quant.ranges_in=results/ranges/lewm_pusht_enccal_pred.pt
+[2026-11-29 02:31:52] start pusht_ladder_all_wfpsmall_s43 seed=43 policy=lewm_pusht_enccal +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder,predictor,projector,pred_proj,action_encoder] +quant.wskip_prefix=[encoder.,projector.,pred_proj.,action_encoder.] +quant.ranges_in=results/ranges/lewm_pusht_enccal_pred.pt
+[2026-11-29 02:42:22] start pusht_ladder_all_wfpsmall_s44 seed=44 policy=lewm_pusht_enccal +quant.wbits=4 +quant.abits=4 +quant.parts=[encoder,predictor,projector,pred_proj,action_encoder] +quant.wskip_prefix=[encoder.,projector.,pred_proj.,action_encoder.] +quant.ranges_in=results/ranges/lewm_pusht_enccal_pred.pt
+[2026-11-29 02:53:54] start pusht_pcalcpfp_c4_7_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.fp_names=[adaLN_modulation]
+[2026-11-29 03:01:59] start pusht_pcalcpfp_c16_1_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_1.pt +quant.fp_names=[adaLN_modulation]
+[2026-11-29 03:10:40] start pusht_pcalcpfp_c16_6_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_6.pt +quant.fp_names=[adaLN_modulation]
+[2026-11-29 03:19:15] start pusht_pcalcpfp_c16_7_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_7.pt +quant.fp_names=[adaLN_modulation]
+[2026-11-29 03:27:48] start pusht_pcal_c4_7_fpneg_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.neg_fp_names=[adaLN_modulation]
+[2026-11-29 03:36:15] start pusht_pcal_c4_7_fpneg_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.neg_fp_names=[adaLN_modulation]
+[2026-11-29 03:45:49] start pusht_pcal_c4_7_fpneg_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.neg_fp_names=[adaLN_modulation]
+[2026-11-29 03:55:23] start pusht_fp_adashift_c4_7_s42 seed=42 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shift_names=[adaLN_modulation]
+[2026-11-29 04:05:04] start pusht_fp_adashift_c4_7_s43 seed=43 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shift_names=[adaLN_modulation]
+[2026-11-29 04:14:45] start pusht_fp_adashift_c4_7_s44 seed=44 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shift_names=[adaLN_modulation]
+[2026-11-29 04:24:32] start pred_cal_n30 seed=42 solver.n_steps=30 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +calib_only=true +quant.ranges_out=results/ranges/pred_w4a4_tworoom_n30.pt
+[2026-11-29 04:25:11] start pred_fixclip_n30_s42 seed=42 solver.n_steps=30 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_tworoom_n30.pt +quant.clip_hi={adaLN_modulation:7.12}
+[2026-11-29 04:32:59] start pred_fixclip_n30_s43 seed=43 solver.n_steps=30 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_tworoom_n30.pt +quant.clip_hi={adaLN_modulation:7.12}
+[2026-11-29 04:41:19] start pred_fixclip_n30_s44 seed=44 solver.n_steps=30 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_tworoom_n30.pt +quant.clip_hi={adaLN_modulation:7.12}
+[2026-11-29 04:49:15] start pred_fixclip_negzero_n30_s42 seed=42 solver.n_steps=30 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_tworoom_n30.pt +quant.clip_hi={adaLN_modulation:7.12} +quant.neg_zero_names=[adaLN_modulation]
+[2026-11-29 04:57:06] start pred_fixclip_negzero_n30_s43 seed=43 solver.n_steps=30 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_tworoom_n30.pt +quant.clip_hi={adaLN_modulation:7.12} +quant.neg_zero_names=[adaLN_modulation]
+[2026-11-29 05:05:13] start pred_fixclip_negzero_n30_s44 seed=44 solver.n_steps=30 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_tworoom_n30.pt +quant.clip_hi={adaLN_modulation:7.12} +quant.neg_zero_names=[adaLN_modulation]
+[2026-11-29 05:13:12] start pusht_pred_fix_n10_s42 seed=42 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt
+[2026-11-29 05:16:26] start pusht_pred_fix_n10_s43 seed=43 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt
+[2026-11-29 05:20:00] start pusht_pred_fix_n10_s44 seed=44 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt
+[2026-11-29 05:23:44] start pusht_pred_negzero_n10_s42 seed=42 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.neg_zero_names=[adaLN_modulation]
+[2026-11-29 05:28:03] start pusht_pred_negzero_n10_s43 seed=43 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.neg_zero_names=[adaLN_modulation]
+[2026-11-29 05:32:33] start pusht_pred_negzero_n10_s44 seed=44 solver.n_steps=10 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.neg_zero_names=[adaLN_modulation]
+[2026-11-29 05:36:58] start extra calibds_pt src/calib_dataset.py --env pusht --n 256 --out results/ranges/pred_w4a4_pusht_dataset.pt
+[2026-11-29 05:37:12] start pusht_pred_dscal_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht_dataset.pt
+[2026-11-29 05:48:45] start pusht_pred_dscal_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht_dataset.pt
+[2026-11-29 06:00:55] start pusht_pred_dscal_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht_dataset.pt
+[2026-11-29 06:12:52] start pusht_pcalorig_c16_6_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_6.pt
+[2026-11-29 06:24:47] start pusht_pcalbc_c16_6_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_6.pt +quant.bc_names=[adaLN_modulation]
+[2026-11-29 06:35:53] start pusht_pcalorig_c16_6_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_6.pt
+[2026-11-29 06:47:56] start pusht_pcalbc_c16_6_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_6.pt +quant.bc_names=[adaLN_modulation]
+[2026-11-29 06:59:03] start pusht_pcalorig_c16_7_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_7.pt
+[2026-11-29 07:11:07] start pusht_pcalbc_c16_7_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_7.pt +quant.bc_names=[adaLN_modulation]
+[2026-11-29 07:22:08] start pusht_pcalorig_c16_7_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_7.pt
+[2026-11-29 07:34:03] start pusht_pcalbc_c16_7_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_7.pt +quant.bc_names=[adaLN_modulation]
+[2026-11-29 07:44:47] start pusht_pcalorig_c4_1_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_1.pt
+[2026-11-29 07:54:17] start pusht_pcalbc_c4_1_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_1.pt +quant.bc_names=[adaLN_modulation]
+[2026-11-29 08:04:23] start pusht_pcalorig_c4_1_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_1.pt
+[2026-11-29 08:14:11] start pusht_pcalbc_c4_1_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_1.pt +quant.bc_names=[adaLN_modulation]
+[2026-11-29 08:24:12] start pusht_pcalorig_c4_4_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_4.pt
+[2026-11-29 08:33:14] start pusht_pcalbc_c4_4_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_4.pt +quant.bc_names=[adaLN_modulation]
+[2026-11-29 08:43:13] start pusht_pcalorig_c4_4_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_4.pt
+[2026-11-29 08:52:38] start pusht_pcalbc_c4_4_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_4.pt +quant.bc_names=[adaLN_modulation]
+[2026-11-29 09:02:22] start pusht_pcalorig_c16_2_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_2.pt
+[2026-11-29 09:11:48] start pusht_pcalbc_c16_2_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_2.pt +quant.bc_names=[adaLN_modulation]
+[2026-11-29 09:21:31] start pusht_pcalorig_c16_2_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_2.pt
+[2026-11-29 09:31:20] start pusht_pcalbc_c16_2_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_2.pt +quant.bc_names=[adaLN_modulation]
+[2026-11-29 09:41:34] start pusht_pcalorig_c16_4_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_4.pt
+[2026-11-29 09:51:15] start pusht_pcalbc_c16_4_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_4.pt +quant.bc_names=[adaLN_modulation]
+[2026-11-29 10:01:42] start pusht_pcalorig_c16_4_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_4.pt
+[2026-11-29 10:12:00] start pusht_pcalbc_c16_4_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c16_4.pt +quant.bc_names=[adaLN_modulation]
+[2026-11-29 10:21:45] start measure ecal_tr_s1 ecal_tr_s1 --env tworoom --ranges results/ranges/enc_w4a4_tworoom.pt --out lewm_tworoom_enccal_s1 --bs 8 --seed 1
+[2026-11-29 10:53:35] start ecal_s1_enc_w4a4_s42 seed=42 policy=lewm_tworoom_enccal_s1 solver.n_steps=10 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_tworoom_enccal_s1.pt
+[2026-11-29 10:55:43] start ecal_s1_enc_w4a4_s43 seed=43 policy=lewm_tworoom_enccal_s1 solver.n_steps=10 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_tworoom_enccal_s1.pt
+[2026-11-29 10:57:50] start ecal_s1_enc_w4a4_s44 seed=44 policy=lewm_tworoom_enccal_s1 solver.n_steps=10 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_tworoom_enccal_s1.pt
+[2026-11-29 10:59:53] start measure ecal_pt_s1 ecal_pt_s1 --env pusht --ranges results/ranges/enc_w4a4_pusht.pt --out lewm_pusht_enccal_s1 --bs 8 --seed 1
+[2026-11-29 11:31:43] start pusht_ecal_s1_enc_w4a4_s42 seed=42 policy=lewm_pusht_enccal_s1 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_pusht_enccal_s1.pt
+[2026-11-29 11:38:01] start pusht_ecal_s1_enc_w4a4_s43 seed=43 policy=lewm_pusht_enccal_s1 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_pusht_enccal_s1.pt
+[2026-11-29 11:44:37] start pusht_ecal_s1_enc_w4a4_s44 seed=44 policy=lewm_pusht_enccal_s1 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_pusht_enccal_s1.pt
+[2026-11-29 11:51:40] start measure ecal_tr_s2 ecal_tr_s2 --env tworoom --ranges results/ranges/enc_w4a4_tworoom.pt --out lewm_tworoom_enccal_s2 --bs 8 --seed 2
+[2026-11-29 12:23:34] start ecal_s2_enc_w4a4_s42 seed=42 policy=lewm_tworoom_enccal_s2 solver.n_steps=10 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_tworoom_enccal_s2.pt
+[2026-11-29 12:25:41] start ecal_s2_enc_w4a4_s43 seed=43 policy=lewm_tworoom_enccal_s2 solver.n_steps=10 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_tworoom_enccal_s2.pt
+[2026-11-29 12:27:50] start ecal_s2_enc_w4a4_s44 seed=44 policy=lewm_tworoom_enccal_s2 solver.n_steps=10 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_tworoom_enccal_s2.pt
+[2026-11-29 12:29:52] start measure ecal_pt_s2 ecal_pt_s2 --env pusht --ranges results/ranges/enc_w4a4_pusht.pt --out lewm_pusht_enccal_s2 --bs 8 --seed 2
+[2026-11-29 13:01:45] start pusht_ecal_s2_enc_w4a4_s42 seed=42 policy=lewm_pusht_enccal_s2 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_pusht_enccal_s2.pt
+[2026-11-29 13:08:05] start pusht_ecal_s2_enc_w4a4_s43 seed=43 policy=lewm_pusht_enccal_s2 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_pusht_enccal_s2.pt
+[2026-11-29 13:15:16] start pusht_ecal_s2_enc_w4a4_s44 seed=44 policy=lewm_pusht_enccal_s2 +quant.abits=4 +quant.parts=[encoder] +quant.ranges_in=results/ranges/lewm_pusht_enccal_s2.pt
+[2026-11-29 17:04:06] start pusht_smoke_sweep +quant.abits=4 +quant.parts=[predictor] +quant.wbits=4 +quant.stats=true +quant.sample_names=[layers.0.adaLN_modulation] +quant.sample_p=0.01 calib_episodes=2 +calib_sweep=2 +calib_chunk=1 +sweep_out=/tmp/scratch/sweep_smoke +sweep_tag=t calib_seed=500
+[2026-11-29 17:04:28] start pusht_smoke_sweep +quant.abits=4 +quant.parts=[predictor] +quant.wbits=4 +quant.stats=true +quant.sample_names=[layers.0.adaLN_modulation] +quant.sample_p=0.01 +calib_episodes=2 +calib_sweep=2 +calib_chunk=1 +sweep_out=/tmp/scratch/sweep_smoke +sweep_tag=t +calib_seed=500
+[2026-11-29 17:14:24] start pusht_smoke_sweep +quant.abits=4 +quant.parts=[predictor] +quant.wbits=4 +quant.stats=true +calib_episodes=2 +calib_sweep=2 +calib_chunk=2 +sweep_out=/tmp/scratch/sweep_smoke +sweep_tag=t +calib_seed=500
+[2026-11-29 17:15:25] start pusht_smoke_sweep2 +quant.abits=4 +quant.parts=[predictor] +quant.wbits=4 +calib_episodes=1 +calib_sweep=3 +calib_chunk=1 +sweep_out=/tmp/scratch/sweep_smoke +sweep_tag=u +calib_seed=500
+[2026-11-29 17:16:45] start pusht_regress_c4_7_fpneg_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.neg_fp_names=[adaLN_modulation]
+[2026-11-29 17:25:17] start pusht_t_dlaw seed=42 eval.num_eval=2 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:37.7000} +quant.bits_names={adaLN_modulation:6} +quant.neg_fp_names=[adaLN_modulation]
+[2026-11-29 17:26:04] start tworoom_t_cn seed=42 eval.num_eval=2 +cost_noise=1.0
+[2026-11-29 17:26:25] start pusht_vecprep seed=42 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shift_names=[adaLN_modulation] +quant.sample_names=[layers.0.adaLN_modulation] +quant.sample_p=0.01 +quant.bc_out=results/vecs/bc_c4_7.pt +quant.samples_out=results/vecs/samples_c4_7.pt +calib_only=true
+[2026-11-29 17:27:30] start pusht_t_vec seed=42 eval.num_eval=2 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shiftvec={adaLN_modulation:results/vecs/v_x05.pt}
+[2026-11-29 17:28:40] start pusht_vecprep2 seed=42 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shift_names=[adaLN_modulation] +quant.bc_out=/tmp/scratch/bc2.pt +calib_only=true
+[2026-11-29 17:30:21] start pusht_sw_n1 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +calib_episodes=1 +calib_sweep=400 +calib_chunk=1 +sweep_out=results/ranges/sweep +sweep_tag=n1 +calib_seed=10000
+[2026-11-29 20:15:30] start pusht_sw_n4 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.stats=true +calib_episodes=4 +calib_sweep=8 +calib_chunk=4 +sweep_out=results/ranges/sweep +sweep_tag=n4 +calib_seed=20000
+[2026-11-29 20:21:06] start pusht_sw_n16 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.stats=true +calib_episodes=16 +calib_sweep=8 +calib_chunk=16 +sweep_out=results/ranges/sweep +sweep_tag=n16 +calib_seed=30000
+[2026-11-29 20:42:56] start pusht_sw_n64 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.stats=true +calib_episodes=64 +calib_sweep=16 +calib_chunk=16 +sweep_out=results/ranges/sweep +sweep_tag=n64 +calib_seed=40000
+[2026-11-29 23:37:24] start pusht_sw_n1_d10001_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n1_10001.pt
+[2026-11-29 23:49:49] start pusht_sw_n1_d10012_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n1_10012.pt
+[2026-11-30 00:02:19] start pusht_sw_n1_d10033_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n1_10033.pt
+[2026-11-30 00:14:17] start pusht_sw_n1_d10037_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n1_10037.pt
+[2026-11-30 00:15:42] start pusht_sw_n1_d10037_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n1_10037.pt
+[2026-11-30 00:27:12] start pusht_sw_n1_d10056_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n1_10056.pt
+[2026-11-30 00:39:26] start pusht_sw_n1_d10135_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n1_10135.pt
+[2026-11-30 00:52:37] start pusht_sw_n1_d10186_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n1_10186.pt
+[2026-11-30 01:04:55] start pusht_sw_n1_d10190_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n1_10190.pt
+[2026-11-30 01:16:50] start pusht_sw_n1_d10205_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n1_10205.pt
+[2026-11-30 01:28:49] start pusht_sw_n1_d10250_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n1_10250.pt
+[2026-11-30 01:40:34] start pusht_sw_n1_d10299_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n1_10299.pt
+[2026-11-30 01:52:06] start pusht_sw_n1_d10336_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n1_10336.pt
+[2026-11-30 02:03:50] start pusht_sw_n1_d10351_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n1_10351.pt
+[2026-11-30 02:15:34] start pusht_sw_n1_d10361_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n1_10361.pt
+[2026-11-30 02:27:06] start pusht_sw_n1_d10265_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n1_10265.pt
+[2026-11-30 02:37:37] start pusht_sw_n1_d10151_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n1_10151.pt
+[2026-11-30 02:48:39] start pusht_sw_n1_d10326_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n1_10326.pt
+[2026-11-30 02:59:55] start pusht_sw_n1_d10247_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n1_10247.pt
+[2026-11-30 03:10:50] start pusht_sw_n1_d10345_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n1_10345.pt
+[2026-11-30 03:18:59] start pusht_sw_n1_d10273_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n1_10273.pt
+[2026-11-30 03:27:15] start pusht_sw_n1_d10365_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n1_10365.pt
+[2026-11-30 03:35:31] start pusht_sw_n1_d10034_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n1_10034.pt
+[2026-11-30 03:43:54] start pusht_sw_n1_d10198_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n1_10198.pt
+[2026-11-30 03:52:10] start pusht_sw_n1_d10005_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n1_10005.pt
+[2026-11-30 04:00:12] start pusht_sw_n1_d10052_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n1_10052.pt
+[2026-11-30 04:08:43] start pusht_sw_n1_d10153_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n1_10153.pt
+[2026-11-30 04:17:08] start pusht_sw_n4_d20000_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n4_20000.pt
+[2026-11-30 04:25:53] start pusht_sw_n4_d20001_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n4_20001.pt
+[2026-11-30 04:34:54] start pusht_sw_n4_d20002_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n4_20002.pt
+[2026-11-30 04:42:48] start pusht_sw_n4_d20003_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n4_20003.pt
+[2026-11-30 04:51:42] start pusht_sw_n4_d20004_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n4_20004.pt
+[2026-11-30 05:00:14] start pusht_sw_n4_d20005_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n4_20005.pt
+[2026-11-30 05:08:45] start pusht_sw_n4_d20006_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n4_20006.pt
+[2026-11-30 05:17:24] start pusht_sw_n4_d20007_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n4_20007.pt
+[2026-11-30 05:25:33] start pusht_sw_n16_d30000_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n16_30000.pt
+[2026-11-30 05:37:04] start pusht_sw_n16_d30001_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n16_30001.pt
+[2026-11-30 05:48:50] start pusht_sw_n16_d30002_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n16_30002.pt
+[2026-11-30 06:00:50] start pusht_sw_n16_d30003_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n16_30003.pt
+[2026-11-30 06:12:51] start pusht_sw_n16_d30004_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n16_30004.pt
+[2026-11-30 06:21:31] start pusht_sw_n16_d30005_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n16_30005.pt
+[2026-11-30 06:33:03] start pusht_sw_n16_d30006_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n16_30006.pt
+[2026-11-30 06:44:44] start pusht_sw_n16_d30007_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n16_30007.pt
+[2026-11-30 06:56:02] start pusht_sw_n64_d40000_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40000.pt
+[2026-11-30 07:07:26] start pusht_sw_n64_d40001_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40001.pt
+[2026-11-30 07:19:15] start pusht_sw_n64_d40002_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40002.pt
+[2026-11-30 07:31:10] start pusht_sw_n64_d40003_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40003.pt
+[2026-11-30 07:42:58] start pusht_sw_n64_d40004_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40004.pt
+[2026-11-30 07:54:53] start pusht_sw_n64_d40005_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40005.pt
+[2026-11-30 08:07:06] start pusht_sw_n64_d40006_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40006.pt
+[2026-11-30 08:20:04] start pusht_sw_n64_d40007_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40007.pt
+[2026-11-30 08:32:58] start pusht_sw_n64_d40008_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40008.pt
+[2026-11-30 08:45:16] start pusht_sw_n64_d40009_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40009.pt
+[2026-11-30 08:57:42] start pusht_sw_n64_d40010_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40010.pt
+[2026-11-30 09:09:51] start pusht_sw_n64_d40011_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40011.pt
+[2026-11-30 09:21:46] start pusht_sw_n64_d40012_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40012.pt
+[2026-11-30 09:34:04] start pusht_sw_n64_d40013_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40013.pt
+[2026-11-30 09:46:16] start pusht_sw_n64_d40014_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40014.pt
+[2026-11-30 09:58:29] start pusht_sw_n64_d40015_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40015.pt
+[2026-11-30 10:10:17] start pusht_dlaw_b4_d035_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:4.9715} +quant.bits_names={adaLN_modulation:4}
+[2026-11-30 10:18:38] start pusht_dlaw_b4_d035_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:4.9715} +quant.bits_names={adaLN_modulation:4}
+[2026-11-30 10:27:30] start pusht_dlaw_b4_d035_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:4.9715} +quant.bits_names={adaLN_modulation:4}
+[2026-11-30 10:36:51] start pusht_dlaw_b5_d035_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:10.5715} +quant.bits_names={adaLN_modulation:5}
+[2026-11-30 10:45:20] start pusht_dlaw_b5_d035_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:10.5715} +quant.bits_names={adaLN_modulation:5}
+[2026-11-30 10:54:11] start pusht_dlaw_b5_d035_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:10.5715} +quant.bits_names={adaLN_modulation:5}
+[2026-11-30 11:03:19] start pusht_dlaw_b6_d035_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:21.7715} +quant.bits_names={adaLN_modulation:6}
+[2026-11-30 11:11:48] start pusht_dlaw_b6_d035_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:21.7715} +quant.bits_names={adaLN_modulation:6}
+[2026-11-30 11:20:18] start pusht_dlaw_b6_d035_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:21.7715} +quant.bits_names={adaLN_modulation:6}
+[2026-11-30 11:29:28] start pusht_dlaw_b4_d045_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:6.4715} +quant.bits_names={adaLN_modulation:4}
+[2026-11-30 11:38:05] start pusht_dlaw_b4_d045_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:6.4715} +quant.bits_names={adaLN_modulation:4}
+[2026-11-30 11:46:42] start pusht_dlaw_b4_d045_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:6.4715} +quant.bits_names={adaLN_modulation:4}
+[2026-11-30 11:55:33] start pusht_dlaw_b5_d045_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:13.6715} +quant.bits_names={adaLN_modulation:5}
+[2026-11-30 12:04:17] start pusht_dlaw_b5_d045_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:13.6715} +quant.bits_names={adaLN_modulation:5}
+[2026-11-30 12:13:32] start pusht_dlaw_b5_d045_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:13.6715} +quant.bits_names={adaLN_modulation:5}
+[2026-11-30 12:22:54] start pusht_dlaw_b6_d045_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:28.0715} +quant.bits_names={adaLN_modulation:6}
+[2026-11-30 12:31:54] start pusht_dlaw_b6_d045_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:28.0715} +quant.bits_names={adaLN_modulation:6}
+[2026-11-30 12:41:00] start pusht_dlaw_b6_d045_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:28.0715} +quant.bits_names={adaLN_modulation:6}
+[2026-11-30 12:50:08] start pusht_dlaw_b4_d049_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:7.0715} +quant.bits_names={adaLN_modulation:4}
+[2026-11-30 12:59:29] start pusht_dlaw_b4_d049_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:7.0715} +quant.bits_names={adaLN_modulation:4}
+[2026-11-30 13:09:07] start pusht_dlaw_b4_d049_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:7.0715} +quant.bits_names={adaLN_modulation:4}
+[2026-11-30 13:18:54] start pusht_dlaw_b5_d049_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:14.9115} +quant.bits_names={adaLN_modulation:5}
+[2026-11-30 13:27:59] start pusht_dlaw_b5_d049_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:14.9115} +quant.bits_names={adaLN_modulation:5}
+[2026-11-30 13:37:36] start pusht_dlaw_b5_d049_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:14.9115} +quant.bits_names={adaLN_modulation:5}
+[2026-11-30 13:46:48] start pusht_dlaw_b6_d049_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:30.5915} +quant.bits_names={adaLN_modulation:6}
+[2026-11-30 13:55:55] start pusht_dlaw_b6_d049_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:30.5915} +quant.bits_names={adaLN_modulation:6}
+[2026-11-30 14:05:47] start pusht_dlaw_b6_d049_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:30.5915} +quant.bits_names={adaLN_modulation:6}
+[2026-11-30 14:15:02] start pusht_dlaw_b4_d052_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:7.5215} +quant.bits_names={adaLN_modulation:4}
+[2026-11-30 14:24:47] start pusht_dlaw_b4_d052_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:7.5215} +quant.bits_names={adaLN_modulation:4}
+[2026-11-30 14:34:47] start pusht_dlaw_b4_d052_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:7.5215} +quant.bits_names={adaLN_modulation:4}
+[2026-11-30 14:44:48] start pusht_dlaw_b5_d052_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:15.8415} +quant.bits_names={adaLN_modulation:5}
+[2026-11-30 14:54:26] start pusht_dlaw_b5_d052_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:15.8415} +quant.bits_names={adaLN_modulation:5}
+[2026-11-30 15:04:33] start pusht_dlaw_b5_d052_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:15.8415} +quant.bits_names={adaLN_modulation:5}
+[2026-11-30 15:14:24] start pusht_dlaw_b6_d052_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:32.4815} +quant.bits_names={adaLN_modulation:6}
+[2026-11-30 15:24:48] start pusht_dlaw_b6_d052_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:32.4815} +quant.bits_names={adaLN_modulation:6}
+[2026-11-30 15:34:47] start pusht_dlaw_b6_d052_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:32.4815} +quant.bits_names={adaLN_modulation:6}
+[2026-11-30 15:45:02] start pusht_dlaw_b4_d055_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:7.9715} +quant.bits_names={adaLN_modulation:4}
+[2026-11-30 15:56:27] start pusht_dlaw_b4_d055_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:7.9715} +quant.bits_names={adaLN_modulation:4}
+[2026-11-30 16:08:38] start pusht_dlaw_b4_d055_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:7.9715} +quant.bits_names={adaLN_modulation:4}
+[2026-11-30 16:20:41] start pusht_dlaw_b5_d055_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:16.7715} +quant.bits_names={adaLN_modulation:5}
+[2026-11-30 16:31:45] start pusht_dlaw_b5_d055_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:16.7715} +quant.bits_names={adaLN_modulation:5}
+[2026-11-30 16:43:26] start pusht_dlaw_b5_d055_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:16.7715} +quant.bits_names={adaLN_modulation:5}
+[2026-11-30 16:54:42] start pusht_dlaw_b6_d055_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:34.3715} +quant.bits_names={adaLN_modulation:6}
+[2026-11-30 17:05:45] start pusht_dlaw_b6_d055_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:34.3715} +quant.bits_names={adaLN_modulation:6}
+[2026-11-30 17:18:16] start pusht_dlaw_b6_d055_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:34.3715} +quant.bits_names={adaLN_modulation:6}
+[2026-11-30 17:30:16] start pusht_dlaw_b4_d058_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:8.4215} +quant.bits_names={adaLN_modulation:4}
+[2026-11-30 17:42:18] start pusht_dlaw_b4_d058_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:8.4215} +quant.bits_names={adaLN_modulation:4}
+[2026-11-30 17:54:56] start pusht_dlaw_b4_d058_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:8.4215} +quant.bits_names={adaLN_modulation:4}
+[2026-11-30 18:07:03] start pusht_dlaw_b5_d058_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:17.7015} +quant.bits_names={adaLN_modulation:5}
+[2026-11-30 18:18:55] start pusht_dlaw_b5_d058_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:17.7015} +quant.bits_names={adaLN_modulation:5}
+[2026-11-30 18:30:46] start pusht_dlaw_b5_d058_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:17.7015} +quant.bits_names={adaLN_modulation:5}
+[2026-11-30 18:43:08] start pusht_dlaw_b6_d058_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:36.2615} +quant.bits_names={adaLN_modulation:6}
+[2026-11-30 18:55:36] start pusht_dlaw_b6_d058_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:36.2615} +quant.bits_names={adaLN_modulation:6}
+[2026-11-30 19:07:44] start pusht_dlaw_b6_d058_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:36.2615} +quant.bits_names={adaLN_modulation:6}
+[2026-11-30 19:19:52] start pusht_dlaw_b4_d062_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:9.0215} +quant.bits_names={adaLN_modulation:4}
+[2026-11-30 19:31:37] start pusht_dlaw_b4_d062_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:9.0215} +quant.bits_names={adaLN_modulation:4}
+[2026-11-30 19:43:36] start pusht_dlaw_b4_d062_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:9.0215} +quant.bits_names={adaLN_modulation:4}
+[2026-11-30 19:55:43] start pusht_dlaw_b5_d062_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:18.9415} +quant.bits_names={adaLN_modulation:5}
+[2026-11-30 20:07:27] start pusht_dlaw_b5_d062_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:18.9415} +quant.bits_names={adaLN_modulation:5}
+[2026-11-30 20:19:13] start pusht_dlaw_b5_d062_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:18.9415} +quant.bits_names={adaLN_modulation:5}
+[2026-11-30 20:30:59] start pusht_dlaw_b6_d062_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:38.7815} +quant.bits_names={adaLN_modulation:6}
+[2026-11-30 20:42:36] start pusht_dlaw_b6_d062_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:38.7815} +quant.bits_names={adaLN_modulation:6}
+[2026-11-30 20:54:03] start pusht_dlaw_b6_d062_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:38.7815} +quant.bits_names={adaLN_modulation:6}
+[2026-11-30 21:06:01] start pusht_dlaw_b4_d070_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:10.2215} +quant.bits_names={adaLN_modulation:4}
+[2026-11-30 21:17:45] start pusht_dlaw_b4_d070_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:10.2215} +quant.bits_names={adaLN_modulation:4}
+[2026-11-30 21:29:22] start pusht_dlaw_b4_d070_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:10.2215} +quant.bits_names={adaLN_modulation:4}
+[2026-11-30 21:41:21] start pusht_dlaw_b5_d070_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:21.4215} +quant.bits_names={adaLN_modulation:5}
+[2026-11-30 21:53:12] start pusht_dlaw_b5_d070_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:21.4215} +quant.bits_names={adaLN_modulation:5}
+[2026-11-30 22:05:29] start pusht_dlaw_b5_d070_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:21.4215} +quant.bits_names={adaLN_modulation:5}
+[2026-11-30 22:17:21] start pusht_dlaw_b6_d070_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:43.8215} +quant.bits_names={adaLN_modulation:6}
+[2026-11-30 22:29:04] start pusht_dlaw_b6_d070_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:43.8215} +quant.bits_names={adaLN_modulation:6}
+[2026-11-30 22:40:48] start pusht_dlaw_b6_d070_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:43.8215} +quant.bits_names={adaLN_modulation:6}
+[2026-11-30 22:52:31] start pusht_dlaw_b4_d085_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:12.4715} +quant.bits_names={adaLN_modulation:4}
+[2026-11-30 23:04:03] start pusht_dlaw_b4_d085_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:12.4715} +quant.bits_names={adaLN_modulation:4}
+[2026-11-30 23:16:02] start pusht_dlaw_b4_d085_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:12.4715} +quant.bits_names={adaLN_modulation:4}
+[2026-11-30 23:27:42] start pusht_dlaw_b5_d085_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:26.0715} +quant.bits_names={adaLN_modulation:5}
+[2026-11-30 23:39:47] start pusht_dlaw_b5_d085_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:26.0715} +quant.bits_names={adaLN_modulation:5}
+[2026-11-30 23:51:53] start pusht_dlaw_b5_d085_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:26.0715} +quant.bits_names={adaLN_modulation:5}
+[2026-12-01 00:03:45] start pusht_dlaw_b6_d085_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:53.2715} +quant.bits_names={adaLN_modulation:6}
+[2026-12-01 00:15:54] start pusht_dlaw_b6_d085_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:53.2715} +quant.bits_names={adaLN_modulation:6}
+[2026-12-01 00:28:35] start pusht_dlaw_b6_d085_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:53.2715} +quant.bits_names={adaLN_modulation:6}
+[2026-12-01 00:40:32] start pusht_dlaw_b4_d100_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:14.7215} +quant.bits_names={adaLN_modulation:4}
+[2026-12-01 00:52:25] start pusht_dlaw_b4_d100_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:14.7215} +quant.bits_names={adaLN_modulation:4}
+[2026-12-01 01:05:23] start pusht_dlaw_b4_d100_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:14.7215} +quant.bits_names={adaLN_modulation:4}
+[2026-12-01 01:17:14] start pusht_dlaw_b5_d100_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:30.7215} +quant.bits_names={adaLN_modulation:5}
+[2026-12-01 01:28:46] start pusht_dlaw_b5_d100_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:30.7215} +quant.bits_names={adaLN_modulation:5}
+[2026-12-01 01:40:49] start pusht_dlaw_b5_d100_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:30.7215} +quant.bits_names={adaLN_modulation:5}
+[2026-12-01 01:52:50] start pusht_dlaw_b6_d100_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:62.7215} +quant.bits_names={adaLN_modulation:6}
+[2026-12-01 02:04:23] start pusht_dlaw_b6_d100_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:62.7215} +quant.bits_names={adaLN_modulation:6}
+[2026-12-01 02:16:36] start pusht_dlaw_b6_d100_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:62.7215} +quant.bits_names={adaLN_modulation:6}
+[2026-12-01 02:28:33] start pusht_dlaw_b8_d049_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:124.6715} +quant.bits_names={adaLN_modulation:8}
+[2026-12-01 02:37:26] start pusht_dlaw_b8_d049_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:124.6715} +quant.bits_names={adaLN_modulation:8}
+[2026-12-01 02:46:48] start pusht_dlaw_b8_d049_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:124.6715} +quant.bits_names={adaLN_modulation:8}
+[2026-12-01 02:55:46] start pusht_dlaw_b8_d062_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:157.8215} +quant.bits_names={adaLN_modulation:8}
+[2026-12-01 03:06:59] start pusht_dlaw_b8_d062_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:157.8215} +quant.bits_names={adaLN_modulation:8}
+[2026-12-01 03:18:39] start pusht_dlaw_b8_d062_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:157.8215} +quant.bits_names={adaLN_modulation:8}
+[2026-12-01 03:30:36] start pusht_dlaw_b8_d085_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:216.4715} +quant.bits_names={adaLN_modulation:8}
+[2026-12-01 03:42:05] start pusht_dlaw_b8_d085_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:216.4715} +quant.bits_names={adaLN_modulation:8}
+[2026-12-01 03:53:41] start pusht_dlaw_b8_d085_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:216.4715} +quant.bits_names={adaLN_modulation:8}
+[2026-12-01 04:05:23] start pusht_dlaw_b4_d062_fpneg_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:9.0215} +quant.bits_names={adaLN_modulation:4} +quant.neg_fp_names=[adaLN_modulation]
+[2026-12-01 04:14:18] start pusht_dlaw_b4_d062_fpneg_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:9.0215} +quant.bits_names={adaLN_modulation:4} +quant.neg_fp_names=[adaLN_modulation]
+[2026-12-01 04:23:18] start pusht_dlaw_b4_d062_fpneg_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:9.0215} +quant.bits_names={adaLN_modulation:4} +quant.neg_fp_names=[adaLN_modulation]
+[2026-12-01 04:32:12] start pusht_dlaw_b4_d085_fpneg_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:12.4715} +quant.bits_names={adaLN_modulation:4} +quant.neg_fp_names=[adaLN_modulation]
+[2026-12-01 04:41:04] start pusht_dlaw_b4_d085_fpneg_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:12.4715} +quant.bits_names={adaLN_modulation:4} +quant.neg_fp_names=[adaLN_modulation]
+[2026-12-01 04:50:33] start pusht_dlaw_b4_d085_fpneg_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:12.4715} +quant.bits_names={adaLN_modulation:4} +quant.neg_fp_names=[adaLN_modulation]
+[2026-12-01 04:59:50] start pusht_dlaw_b6_d062_fpneg_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:38.7815} +quant.bits_names={adaLN_modulation:6} +quant.neg_fp_names=[adaLN_modulation]
+[2026-12-01 05:08:41] start pusht_dlaw_b6_d062_fpneg_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:38.7815} +quant.bits_names={adaLN_modulation:6} +quant.neg_fp_names=[adaLN_modulation]
+[2026-12-01 05:18:07] start pusht_dlaw_b6_d062_fpneg_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:38.7815} +quant.bits_names={adaLN_modulation:6} +quant.neg_fp_names=[adaLN_modulation]
+[2026-12-01 05:27:22] start pusht_dlaw_b6_d085_fpneg_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:53.2715} +quant.bits_names={adaLN_modulation:6} +quant.neg_fp_names=[adaLN_modulation]
+[2026-12-01 05:36:39] start pusht_dlaw_b6_d085_fpneg_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:53.2715} +quant.bits_names={adaLN_modulation:6} +quant.neg_fp_names=[adaLN_modulation]
+[2026-12-01 05:46:25] start pusht_dlaw_b6_d085_fpneg_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:53.2715} +quant.bits_names={adaLN_modulation:6} +quant.neg_fp_names=[adaLN_modulation]
+[2026-12-01 05:55:47] start pusht_sw_n64_d40000_p9999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40000_p9999.pt
+[2026-12-01 06:03:42] start pusht_sw_n64_d40000_mse_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40000_mse.pt
+[2026-12-01 06:11:56] start pusht_sw_n64_d40000_sym_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40000_sym.pt
+[2026-12-01 06:24:01] start pusht_sw_n64_d40000_perch_ada_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40000_perch_ada.pt
+[2026-12-01 06:32:51] start pusht_sw_n64_d40000_p999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40000_p999.pt
+[2026-12-01 06:41:15] start pusht_sw_n64_d40001_p9999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40001_p9999.pt
+[2026-12-01 06:48:58] start pusht_sw_n64_d40001_mse_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40001_mse.pt
+[2026-12-01 06:56:52] start pusht_sw_n64_d40001_sym_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40001_sym.pt
+[2026-12-01 07:08:26] start pusht_sw_n64_d40001_perch_ada_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40001_perch_ada.pt
+[2026-12-01 07:17:09] start pusht_sw_n64_d40001_p999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40001_p999.pt
+[2026-12-01 07:25:39] start pusht_sw_n64_d40002_p9999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40002_p9999.pt
+[2026-12-01 07:36:08] start pusht_sw_n64_d40002_mse_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40002_mse.pt
+[2026-12-01 07:43:46] start pusht_sw_n64_d40002_sym_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40002_sym.pt
+[2026-12-01 07:55:44] start pusht_sw_n64_d40002_perch_ada_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40002_perch_ada.pt
+[2026-12-01 08:05:07] start pusht_sw_n64_d40002_p999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40002_p999.pt
+[2026-12-01 08:12:50] start pusht_sw_n64_d40003_p9999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40003_p9999.pt
+[2026-12-01 08:20:54] start pusht_sw_n64_d40003_mse_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40003_mse.pt
+[2026-12-01 08:29:51] start pusht_sw_n64_d40003_sym_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40003_sym.pt
+[2026-12-01 08:42:07] start pusht_sw_n64_d40003_perch_ada_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40003_perch_ada.pt
+[2026-12-01 08:50:52] start pusht_sw_n64_d40003_p999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40003_p999.pt
+[2026-12-01 08:58:58] start pusht_sw_n64_d40004_p9999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40004_p9999.pt
+[2026-12-01 09:06:52] start pusht_sw_n64_d40004_mse_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40004_mse.pt
+[2026-12-01 09:15:09] start pusht_sw_n64_d40004_sym_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40004_sym.pt
+[2026-12-01 09:26:52] start pusht_sw_n64_d40004_perch_ada_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40004_perch_ada.pt
+[2026-12-01 09:35:44] start pusht_sw_n64_d40004_p999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40004_p999.pt
+[2026-12-01 09:43:35] start pusht_sw_n64_d40005_p9999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40005_p9999.pt
+[2026-12-01 09:51:37] start pusht_sw_n64_d40005_mse_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40005_mse.pt
+[2026-12-01 09:59:59] start pusht_sw_n64_d40005_sym_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40005_sym.pt
+[2026-12-01 10:11:20] start pusht_sw_n64_d40005_perch_ada_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40005_perch_ada.pt
+[2026-12-01 10:19:56] start pusht_sw_n64_d40005_p999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40005_p999.pt
+[2026-12-01 10:28:11] start pusht_sw_n64_d40006_p9999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40006_p9999.pt
+[2026-12-01 10:35:57] start pusht_sw_n64_d40006_mse_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40006_mse.pt
+[2026-12-01 10:44:21] start pusht_sw_n64_d40006_sym_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40006_sym.pt
+[2026-12-01 10:55:56] start pusht_sw_n64_d40006_perch_ada_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40006_perch_ada.pt
+[2026-12-01 11:04:53] start pusht_sw_n64_d40006_p999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40006_p999.pt
+[2026-12-01 11:12:59] start pusht_sw_n64_d40007_p9999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40007_p9999.pt
+[2026-12-01 11:20:50] start pusht_sw_n64_d40007_mse_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40007_mse.pt
+[2026-12-01 11:29:06] start pusht_sw_n64_d40007_sym_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40007_sym.pt
+[2026-12-01 11:40:40] start pusht_sw_n64_d40007_perch_ada_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40007_perch_ada.pt
+[2026-12-01 11:50:06] start pusht_sw_n64_d40007_p999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40007_p999.pt
+[2026-12-01 11:57:50] start pusht_sw_n64_d40008_p9999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40008_p9999.pt
+[2026-12-01 12:05:56] start pusht_sw_n64_d40008_mse_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40008_mse.pt
+[2026-12-01 12:13:48] start pusht_sw_n64_d40008_sym_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40008_sym.pt
+[2026-12-01 12:24:52] start pusht_sw_n64_d40008_perch_ada_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40008_perch_ada.pt
+[2026-12-01 12:33:35] start pusht_sw_n64_d40008_p999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40008_p999.pt
+[2026-12-01 12:41:27] start pusht_sw_n64_d40009_p9999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40009_p9999.pt
+[2026-12-01 12:48:50] start pusht_sw_n64_d40009_mse_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40009_mse.pt
+[2026-12-01 12:56:42] start pusht_sw_n64_d40009_sym_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40009_sym.pt
+[2026-12-01 13:07:47] start pusht_sw_n64_d40009_perch_ada_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40009_perch_ada.pt
+[2026-12-01 13:16:37] start pusht_sw_n64_d40009_p999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40009_p999.pt
+[2026-12-01 13:25:14] start pusht_sw_n64_d40010_p9999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40010_p9999.pt
+[2026-12-01 13:33:00] start pusht_sw_n64_d40010_mse_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40010_mse.pt
+[2026-12-01 13:41:14] start pusht_sw_n64_d40010_sym_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40010_sym.pt
+[2026-12-01 13:52:42] start pusht_sw_n64_d40010_perch_ada_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40010_perch_ada.pt
+[2026-12-01 14:01:54] start pusht_sw_n64_d40010_p999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40010_p999.pt
+[2026-12-01 14:09:46] start pusht_sw_n64_d40011_p9999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40011_p9999.pt
+[2026-12-01 14:17:31] start pusht_sw_n64_d40011_mse_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40011_mse.pt
+[2026-12-01 14:25:44] start pusht_sw_n64_d40011_sym_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40011_sym.pt
+[2026-12-01 14:36:57] start pusht_sw_n64_d40011_perch_ada_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40011_perch_ada.pt
+[2026-12-01 14:45:00] start pusht_sw_n64_d40011_p999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40011_p999.pt
+[2026-12-01 14:53:36] start pusht_sw_n64_d40012_p9999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40012_p9999.pt
+[2026-12-01 15:01:12] start pusht_sw_n64_d40012_mse_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40012_mse.pt
+[2026-12-01 15:09:18] start pusht_sw_n64_d40012_sym_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40012_sym.pt
+[2026-12-01 15:20:52] start pusht_sw_n64_d40012_perch_ada_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40012_perch_ada.pt
+[2026-12-01 15:29:19] start pusht_sw_n64_d40012_p999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40012_p999.pt
+[2026-12-01 15:37:26] start pusht_sw_n64_d40013_p9999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40013_p9999.pt
+[2026-12-01 15:45:24] start pusht_sw_n64_d40013_mse_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40013_mse.pt
+[2026-12-01 15:53:46] start pusht_sw_n64_d40013_sym_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40013_sym.pt
+[2026-12-01 16:05:29] start pusht_sw_n64_d40013_perch_ada_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40013_perch_ada.pt
+[2026-12-01 16:14:03] start pusht_sw_n64_d40013_p999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40013_p999.pt
+[2026-12-01 16:22:03] start pusht_sw_n64_d40014_p9999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40014_p9999.pt
+[2026-12-01 16:29:48] start pusht_sw_n64_d40014_mse_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40014_mse.pt
+[2026-12-01 16:37:55] start pusht_sw_n64_d40014_sym_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40014_sym.pt
+[2026-12-01 16:49:36] start pusht_sw_n64_d40014_perch_ada_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40014_perch_ada.pt
+[2026-12-01 16:58:16] start pusht_sw_n64_d40014_p999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40014_p999.pt
+[2026-12-01 17:06:36] start pusht_sw_n64_d40015_p9999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40015_p9999.pt
+[2026-12-01 17:14:22] start pusht_sw_n64_d40015_mse_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40015_mse.pt
+[2026-12-01 17:22:28] start pusht_sw_n64_d40015_sym_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40015_sym.pt
+[2026-12-01 17:34:13] start pusht_sw_n64_d40015_perch_ada_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40015_perch_ada.pt
+[2026-12-01 17:43:25] start pusht_sw_n64_d40015_p999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40015_p999.pt
+[2026-12-01 17:51:39] start pusht_sw_n4_d20000_sym_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n4_20000_sym.pt
+[2026-12-01 18:02:58] start pusht_sw_n4_d20001_sym_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n4_20001_sym.pt
+[2026-12-01 18:14:17] start pusht_sw_n4_d20002_sym_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n4_20002_sym.pt
+[2026-12-01 18:25:59] start pusht_sw_n4_d20003_sym_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n4_20003_sym.pt
+[2026-12-01 18:37:12] start pusht_sw_n4_d20004_sym_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n4_20004_sym.pt
+[2026-12-01 18:48:14] start pusht_sw_n4_d20005_sym_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n4_20005_sym.pt
+[2026-12-01 18:59:30] start pusht_sw_n4_d20006_sym_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n4_20006_sym.pt
+[2026-12-01 19:10:20] start pusht_sw_n4_d20007_sym_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n4_20007_sym.pt
+[2026-12-01 19:21:38] start pusht_sw_n64_d40000_a8_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40000.pt +quant.a8_names=[adaLN_modulation]
+[2026-12-01 19:30:20] start pusht_sw_n64_d40000_pathfp_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40000.pt +quant.fp_names=[adaLN_modulation]
+[2026-12-01 19:38:12] start pusht_sw_n64_d40000_bc_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40000.pt +quant.bc_names=[adaLN_modulation]
+[2026-12-01 19:48:58] start pusht_sw_n64_d40001_a8_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40001.pt +quant.a8_names=[adaLN_modulation]
+[2026-12-01 19:57:50] start pusht_sw_n64_d40001_pathfp_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40001.pt +quant.fp_names=[adaLN_modulation]
+[2026-12-01 20:06:30] start pusht_sw_n64_d40001_bc_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40001.pt +quant.bc_names=[adaLN_modulation]
+[2026-12-01 20:16:12] start pusht_sw_n64_d40002_a8_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40002.pt +quant.a8_names=[adaLN_modulation]
+[2026-12-01 20:24:36] start pusht_sw_n64_d40002_pathfp_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40002.pt +quant.fp_names=[adaLN_modulation]
+[2026-12-01 20:32:40] start pusht_sw_n64_d40002_bc_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40002.pt +quant.bc_names=[adaLN_modulation]
+[2026-12-01 20:43:35] start pusht_sw_n64_d40003_a8_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40003.pt +quant.a8_names=[adaLN_modulation]
+[2026-12-01 20:52:21] start pusht_sw_n64_d40003_pathfp_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40003.pt +quant.fp_names=[adaLN_modulation]
+[2026-12-01 21:00:33] start pusht_sw_n64_d40003_bc_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40003.pt +quant.bc_names=[adaLN_modulation]
+[2026-12-01 21:10:20] start pusht_sw_n64_d40004_a8_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40004.pt +quant.a8_names=[adaLN_modulation]
+[2026-12-01 21:18:41] start pusht_sw_n64_d40004_pathfp_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40004.pt +quant.fp_names=[adaLN_modulation]
+[2026-12-01 21:26:37] start pusht_sw_n64_d40004_bc_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40004.pt +quant.bc_names=[adaLN_modulation]
+[2026-12-01 21:36:57] start pusht_sw_n64_d40005_a8_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40005.pt +quant.a8_names=[adaLN_modulation]
+[2026-12-01 21:45:36] start pusht_sw_n64_d40005_pathfp_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40005.pt +quant.fp_names=[adaLN_modulation]
+[2026-12-01 21:54:11] start pusht_sw_n64_d40005_bc_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40005.pt +quant.bc_names=[adaLN_modulation]
+[2026-12-01 22:03:43] start pusht_sw_n64_d40006_a8_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40006.pt +quant.a8_names=[adaLN_modulation]
+[2026-12-01 22:12:35] start pusht_sw_n64_d40006_pathfp_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40006.pt +quant.fp_names=[adaLN_modulation]
+[2026-12-01 22:20:46] start pusht_sw_n64_d40006_bc_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40006.pt +quant.bc_names=[adaLN_modulation]
+[2026-12-01 22:30:34] start pusht_sw_n64_d40007_a8_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40007.pt +quant.a8_names=[adaLN_modulation]
+[2026-12-01 22:39:02] start pusht_sw_n64_d40007_pathfp_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40007.pt +quant.fp_names=[adaLN_modulation]
+[2026-12-01 22:47:57] start pusht_sw_n64_d40007_bc_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40007.pt +quant.bc_names=[adaLN_modulation]
+[2026-12-01 22:57:18] start pusht_sw_n64_d40008_a8_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40008.pt +quant.a8_names=[adaLN_modulation]
+[2026-12-01 23:06:02] start pusht_sw_n64_d40008_pathfp_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40008.pt +quant.fp_names=[adaLN_modulation]
+[2026-12-01 23:14:32] start pusht_sw_n64_d40008_bc_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40008.pt +quant.bc_names=[adaLN_modulation]
+[2026-12-01 23:24:50] start pusht_sw_n64_d40009_a8_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40009.pt +quant.a8_names=[adaLN_modulation]
+[2026-12-01 23:33:20] start pusht_sw_n64_d40009_pathfp_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40009.pt +quant.fp_names=[adaLN_modulation]
+[2026-12-01 23:41:36] start pusht_sw_n64_d40009_bc_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40009.pt +quant.bc_names=[adaLN_modulation]
+[2026-12-01 23:51:00] start pusht_sw_n64_d40010_a8_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40010.pt +quant.a8_names=[adaLN_modulation]
+[2026-12-01 23:59:38] start pusht_sw_n64_d40010_pathfp_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40010.pt +quant.fp_names=[adaLN_modulation]
+[2026-12-02 00:08:06] start pusht_sw_n64_d40010_bc_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40010.pt +quant.bc_names=[adaLN_modulation]
+[2026-12-02 00:18:19] start pusht_sw_n64_d40011_a8_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40011.pt +quant.a8_names=[adaLN_modulation]
+[2026-12-02 00:26:34] start pusht_sw_n64_d40011_pathfp_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40011.pt +quant.fp_names=[adaLN_modulation]
+[2026-12-02 00:35:01] start pusht_sw_n64_d40011_bc_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40011.pt +quant.bc_names=[adaLN_modulation]
+[2026-12-02 00:45:00] start pusht_sw_n64_d40000_a8_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40000.pt +quant.a8_names=[adaLN_modulation]
+[2026-12-02 00:54:19] start pusht_sw_n64_d40000_pathfp_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40000.pt +quant.fp_names=[adaLN_modulation]
+[2026-12-02 01:04:06] start pusht_sw_n64_d40000_a8_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40000.pt +quant.a8_names=[adaLN_modulation]
+[2026-12-02 01:14:19] start pusht_sw_n64_d40000_pathfp_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40000.pt +quant.fp_names=[adaLN_modulation]
+[2026-12-02 01:24:05] start pusht_sw_n64_d40001_a8_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40001.pt +quant.a8_names=[adaLN_modulation]
+[2026-12-02 01:33:27] start pusht_sw_n64_d40001_pathfp_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40001.pt +quant.fp_names=[adaLN_modulation]
+[2026-12-02 01:42:50] start pusht_sw_n64_d40001_a8_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40001.pt +quant.a8_names=[adaLN_modulation]
+[2026-12-02 01:52:20] start pusht_sw_n64_d40001_pathfp_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40001.pt +quant.fp_names=[adaLN_modulation]
+[2026-12-02 02:01:30] start pusht_sw_n64_d40002_a8_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40002.pt +quant.a8_names=[adaLN_modulation]
+[2026-12-02 02:10:54] start pusht_sw_n64_d40002_pathfp_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40002.pt +quant.fp_names=[adaLN_modulation]
+[2026-12-02 02:20:10] start pusht_sw_n64_d40002_a8_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40002.pt +quant.a8_names=[adaLN_modulation]
+[2026-12-02 02:29:40] start pusht_sw_n64_d40002_pathfp_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40002.pt +quant.fp_names=[adaLN_modulation]
+[2026-12-02 02:38:51] start pusht_sw_n64_d40003_a8_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40003.pt +quant.a8_names=[adaLN_modulation]
+[2026-12-02 02:48:14] start pusht_sw_n64_d40003_pathfp_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40003.pt +quant.fp_names=[adaLN_modulation]
+[2026-12-02 02:57:02] start pusht_sw_n64_d40003_a8_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40003.pt +quant.a8_names=[adaLN_modulation]
+[2026-12-02 03:06:33] start pusht_sw_n64_d40003_pathfp_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40003.pt +quant.fp_names=[adaLN_modulation]
+[2026-12-02 03:15:42] start pusht_sw_n64_d40004_a8_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40004.pt +quant.a8_names=[adaLN_modulation]
+[2026-12-02 03:25:08] start pusht_sw_n64_d40004_pathfp_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40004.pt +quant.fp_names=[adaLN_modulation]
+[2026-12-02 03:34:03] start pusht_sw_n64_d40004_a8_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40004.pt +quant.a8_names=[adaLN_modulation]
+[2026-12-02 03:43:29] start pusht_sw_n64_d40004_pathfp_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40004.pt +quant.fp_names=[adaLN_modulation]
+[2026-12-02 03:52:32] start pusht_sw_n64_d40005_a8_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40005.pt +quant.a8_names=[adaLN_modulation]
+[2026-12-02 04:01:42] start pusht_sw_n64_d40005_pathfp_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40005.pt +quant.fp_names=[adaLN_modulation]
+[2026-12-02 04:11:08] start pusht_sw_n64_d40005_a8_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40005.pt +quant.a8_names=[adaLN_modulation]
+[2026-12-02 04:20:32] start pusht_sw_n64_d40005_pathfp_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40005.pt +quant.fp_names=[adaLN_modulation]
+[2026-12-02 04:29:52] start pusht_sw_n64_d40006_a8_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40006.pt +quant.a8_names=[adaLN_modulation]
+[2026-12-02 04:39:08] start pusht_sw_n64_d40006_pathfp_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40006.pt +quant.fp_names=[adaLN_modulation]
+[2026-12-02 04:48:26] start pusht_sw_n64_d40006_a8_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40006.pt +quant.a8_names=[adaLN_modulation]
+[2026-12-02 04:58:12] start pusht_sw_n64_d40006_pathfp_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40006.pt +quant.fp_names=[adaLN_modulation]
+[2026-12-02 05:07:44] start pusht_sw_n64_d40007_a8_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40007.pt +quant.a8_names=[adaLN_modulation]
+[2026-12-02 05:16:55] start pusht_sw_n64_d40007_pathfp_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40007.pt +quant.fp_names=[adaLN_modulation]
+[2026-12-02 05:25:44] start pusht_sw_n64_d40007_a8_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40007.pt +quant.a8_names=[adaLN_modulation]
+[2026-12-02 05:35:30] start pusht_sw_n64_d40007_pathfp_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/n64_40007.pt +quant.fp_names=[adaLN_modulation]
+[2026-12-02 05:45:04] start pusht_fp_vec_v_x025_s42 seed=42 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shiftvec={adaLN_modulation:results/vecs/v_x025.pt}
+[2026-12-02 05:52:16] start pusht_fp_vec_v_x025_s43 seed=43 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shiftvec={adaLN_modulation:results/vecs/v_x025.pt}
+[2026-12-02 05:59:12] start pusht_fp_vec_v_x025_s44 seed=44 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shiftvec={adaLN_modulation:results/vecs/v_x025.pt}
+[2026-12-02 06:06:24] start pusht_fp_vec_v_x1_s42 seed=42 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shiftvec={adaLN_modulation:results/vecs/v_x1.pt}
+[2026-12-02 06:15:29] start pusht_fp_vec_v_x1_s43 seed=43 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shiftvec={adaLN_modulation:results/vecs/v_x1.pt}
+[2026-12-02 06:24:35] start pusht_fp_vec_v_x1_s44 seed=44 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shiftvec={adaLN_modulation:results/vecs/v_x1.pt}
+[2026-12-02 06:33:59] start pusht_fp_vec_v_x05_s42 seed=42 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shiftvec={adaLN_modulation:results/vecs/v_x05.pt}
+[2026-12-02 06:42:21] start pusht_fp_vec_v_x05_s43 seed=43 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shiftvec={adaLN_modulation:results/vecs/v_x05.pt}
+[2026-12-02 06:50:59] start pusht_fp_vec_v_x05_s44 seed=44 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shiftvec={adaLN_modulation:results/vecs/v_x05.pt}
+[2026-12-02 06:59:30] start pusht_fp_vec_v_neg_s42 seed=42 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shiftvec={adaLN_modulation:results/vecs/v_neg.pt}
+[2026-12-02 07:08:16] start pusht_fp_vec_v_neg_s43 seed=43 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shiftvec={adaLN_modulation:results/vecs/v_neg.pt}
+[2026-12-02 07:17:15] start pusht_fp_vec_v_neg_s44 seed=44 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shiftvec={adaLN_modulation:results/vecs/v_neg.pt}
+[2026-12-02 07:26:44] start pusht_fp_vec_v_pos_s42 seed=42 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shiftvec={adaLN_modulation:results/vecs/v_pos.pt}
+[2026-12-02 07:33:36] start pusht_fp_vec_v_pos_s43 seed=43 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shiftvec={adaLN_modulation:results/vecs/v_pos.pt}
+[2026-12-02 07:40:26] start pusht_fp_vec_v_pos_s44 seed=44 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shiftvec={adaLN_modulation:results/vecs/v_pos.pt}
+[2026-12-02 07:47:21] start pusht_fp_vec_const_s42 seed=42 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shiftvec={adaLN_modulation:results/vecs/const.pt}
+[2026-12-02 07:54:57] start pusht_fp_vec_const_s43 seed=43 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shiftvec={adaLN_modulation:results/vecs/const.pt}
+[2026-12-02 08:02:32] start pusht_fp_vec_const_s44 seed=44 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shiftvec={adaLN_modulation:results/vecs/const.pt}
+[2026-12-02 08:10:47] start pusht_fp_vec_rand0_s42 seed=42 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shiftvec={adaLN_modulation:results/vecs/rand0.pt}
+[2026-12-02 08:17:05] start pusht_fp_vec_rand0_s43 seed=43 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shiftvec={adaLN_modulation:results/vecs/rand0.pt}
+[2026-12-02 08:23:15] start pusht_fp_vec_rand0_s44 seed=44 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shiftvec={adaLN_modulation:results/vecs/rand0.pt}
+[2026-12-02 08:29:55] start pusht_fp_vec_rand1_s42 seed=42 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shiftvec={adaLN_modulation:results/vecs/rand1.pt}
+[2026-12-02 08:37:33] start pusht_fp_vec_rand1_s43 seed=43 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shiftvec={adaLN_modulation:results/vecs/rand1.pt}
+[2026-12-02 08:44:50] start pusht_fp_vec_rand1_s44 seed=44 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shiftvec={adaLN_modulation:results/vecs/rand1.pt}
+[2026-12-02 08:52:04] start pusht_fp_vec_rand2_s42 seed=42 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shiftvec={adaLN_modulation:results/vecs/rand2.pt}
+[2026-12-02 08:59:21] start pusht_fp_vec_rand3_s42 seed=42 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shiftvec={adaLN_modulation:results/vecs/rand3.pt}
+[2026-12-02 09:05:23] start pusht_fp_vec_rand4_s42 seed=42 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shiftvec={adaLN_modulation:results/vecs/rand4.pt}
+[2026-12-02 09:11:54] start pusht_fp_vec_rand5_s42 seed=42 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shiftvec={adaLN_modulation:results/vecs/rand5.pt}
+[2026-12-02 09:18:18] start pusht_fp_vec_perm0_s42 seed=42 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shiftvec={adaLN_modulation:results/vecs/perm0.pt}
+[2026-12-02 09:25:01] start pusht_fp_vec_perm1_s42 seed=42 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shiftvec={adaLN_modulation:results/vecs/perm1.pt}
+[2026-12-02 09:32:34] start pusht_fp_vec_perm2_s42 seed=42 +quant.abits=4 +quant.parts=[predictor] +quant.include_names=[adaLN_modulation] +quant.ranges_in=results/ranges/pcal/pusht_pred_c4_7.pt +quant.shiftvec={adaLN_modulation:results/vecs/perm2.pt}
+[2026-12-02 09:39:24] start pusht_fp_cn025_s42 seed=42 +cost_noise=0.25
+[2026-12-02 09:45:19] start tworoom_fp_cn025_s42 seed=42 +cost_noise=0.25
+[2026-12-02 09:50:56] start pusht_fp_cn025_s43 seed=43 +cost_noise=0.25
+[2026-12-02 09:56:47] start tworoom_fp_cn025_s43 seed=43 +cost_noise=0.25
+[2026-12-02 10:02:33] start pusht_fp_cn025_s44 seed=44 +cost_noise=0.25
+[2026-12-02 10:08:35] start tworoom_fp_cn025_s44 seed=44 +cost_noise=0.25
+[2026-12-02 10:14:05] start pusht_fp_cn050_s42 seed=42 +cost_noise=0.5
+[2026-12-02 10:20:12] start tworoom_fp_cn050_s42 seed=42 +cost_noise=0.5
+[2026-12-02 10:25:37] start pusht_fp_cn050_s43 seed=43 +cost_noise=0.5
+[2026-12-02 10:31:39] start tworoom_fp_cn050_s43 seed=43 +cost_noise=0.5
+[2026-12-02 10:37:43] start pusht_fp_cn050_s44 seed=44 +cost_noise=0.5
+[2026-12-02 10:44:16] start tworoom_fp_cn050_s44 seed=44 +cost_noise=0.5
+[2026-12-02 10:49:48] start pusht_fp_cn100_s42 seed=42 +cost_noise=1.0
+[2026-12-02 10:56:25] start tworoom_fp_cn100_s42 seed=42 +cost_noise=1.0
+[2026-12-02 11:01:49] start pusht_fp_cn100_s43 seed=43 +cost_noise=1.0
+[2026-12-02 11:08:17] start tworoom_fp_cn100_s43 seed=43 +cost_noise=1.0
+[2026-12-02 11:14:04] start pusht_fp_cn100_s44 seed=44 +cost_noise=1.0
+[2026-12-02 11:20:45] start tworoom_fp_cn100_s44 seed=44 +cost_noise=1.0
+[2026-12-02 11:26:37] start pusht_fp_cn200_s42 seed=42 +cost_noise=2.0
+[2026-12-02 11:33:37] start tworoom_fp_cn200_s42 seed=42 +cost_noise=2.0
+[2026-12-02 11:39:45] start pusht_fp_cn200_s43 seed=43 +cost_noise=2.0
+[2026-12-02 11:47:05] start tworoom_fp_cn200_s43 seed=43 +cost_noise=2.0
+[2026-12-02 11:53:25] start pusht_fp_cn200_s44 seed=44 +cost_noise=2.0
+[2026-12-02 12:00:50] start tworoom_fp_cn200_s44 seed=44 +cost_noise=2.0
+[2026-12-02 12:06:20] start tworoom_dlaw_b4_d049_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_tworoom_n30.pt +quant.set_hi={adaLN_modulation:7.0715}
+[2026-12-02 12:13:49] start tworoom_dlaw_b4_d049_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_tworoom_n30.pt +quant.set_hi={adaLN_modulation:7.0715}
+[2026-12-02 12:22:03] start tworoom_dlaw_b4_d049_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_tworoom_n30.pt +quant.set_hi={adaLN_modulation:7.0715}
+[2026-12-02 12:29:33] start tworoom_dlaw_b4_d100_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_tworoom_n30.pt +quant.set_hi={adaLN_modulation:14.7215}
+[2026-12-02 12:37:03] start tworoom_dlaw_b4_d100_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_tworoom_n30.pt +quant.set_hi={adaLN_modulation:14.7215}
+[2026-12-02 12:45:16] start tworoom_dlaw_b4_d100_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_tworoom_n30.pt +quant.set_hi={adaLN_modulation:14.7215}
+[2026-12-02 12:52:53] start tworoom_dlaw_b4_d150_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_tworoom_n30.pt +quant.set_hi={adaLN_modulation:22.2215}
+[2026-12-02 13:00:37] start tworoom_dlaw_b4_d150_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_tworoom_n30.pt +quant.set_hi={adaLN_modulation:22.2215}
+[2026-12-02 13:09:06] start tworoom_dlaw_b4_d150_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_tworoom_n30.pt +quant.set_hi={adaLN_modulation:22.2215}
+[2026-12-02 13:17:44] start tworoom_dlaw_b4_d200_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_tworoom_n30.pt +quant.set_hi={adaLN_modulation:29.7215}
+[2026-12-02 13:26:21] start tworoom_dlaw_b4_d200_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_tworoom_n30.pt +quant.set_hi={adaLN_modulation:29.7215}
+[2026-12-02 13:35:40] start tworoom_dlaw_b4_d200_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_tworoom_n30.pt +quant.set_hi={adaLN_modulation:29.7215}
+[2026-12-02 13:44:40] start tworoom_pred_n30_fpneg_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_tworoom_n30.pt +quant.neg_fp_names=[adaLN_modulation]
+[2026-12-02 13:52:20] start tworoom_pred_n30_fpneg_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_tworoom_n30.pt +quant.neg_fp_names=[adaLN_modulation]
+[2026-12-02 14:00:14] start tworoom_pred_n30_fpneg_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_tworoom_n30.pt +quant.neg_fp_names=[adaLN_modulation]
+[2026-12-02 14:07:59] start pusht_sw_all4 +quant.wbits=4 +quant.abits=4 +quant.stats=true +calib_episodes=4 +calib_sweep=1 +calib_chunk=4 +sweep_out=results/ranges/allrng +sweep_tag=all4 +calib_seed=1234
+[2026-12-02 14:09:11] start pusht_allrng_minmax_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/allrng/all4_minmax.pt
+[2026-12-02 14:20:28] start pusht_allrng_minmax_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/allrng/all4_minmax.pt
+[2026-12-02 14:32:04] start tworoom_dlaw_b4_d200_fpneg_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_tworoom_n30.pt +quant.set_hi={adaLN_modulation:29.7215} +quant.neg_fp_names=[adaLN_modulation]
+[2026-12-02 14:39:58] start tworoom_dlaw_b4_d200_fpneg_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_tworoom_n30.pt +quant.set_hi={adaLN_modulation:29.7215} +quant.neg_fp_names=[adaLN_modulation]
+[2026-12-02 14:47:52] start tworoom_dlaw_b4_d200_fpneg_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/pred_w4a4_tworoom_n30.pt +quant.set_hi={adaLN_modulation:29.7215} +quant.neg_fp_names=[adaLN_modulation]
+[2026-12-02 14:56:22] start pusht_allrng_minmax_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/allrng/all4_minmax.pt
+[2026-12-02 15:07:46] start pusht_allrng_p999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/allrng/all4_p999.pt
+[2026-12-02 15:17:40] start pusht_allrng_p999_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/allrng/all4_p999.pt
+[2026-12-02 15:27:46] start pusht_allrng_p999_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/allrng/all4_p999.pt
+[2026-12-02 15:37:41] start pusht_allrng_mse_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/allrng/all4_mse.pt
+[2026-12-02 15:47:25] start pusht_allrng_mse_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/allrng/all4_mse.pt
+[2026-12-02 15:57:41] start pusht_allrng_mse_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/allrng/all4_mse.pt
+[2026-12-02 16:08:14] start pusht_allrng_p9999_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/allrng/all4_p9999.pt
+[2026-12-02 16:17:36] start pusht_allrng_p9999_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/allrng/all4_p9999.pt
+[2026-12-02 16:28:16] start pusht_allrng_p9999_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/allrng/all4_p9999.pt
+[2026-12-02 16:38:39] start pusht_sw_n64_d40000_minmax_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40000_minmax.pt
+[2026-12-02 16:50:44] start pusht_sw_n64_d40000_minmax_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40000_minmax.pt
+[2026-12-02 17:02:57] start pusht_sw_n64_d40000_p999_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40000_p999.pt
+[2026-12-02 17:11:04] start pusht_sw_n64_d40000_p999_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40000_p999.pt
+[2026-12-02 17:19:27] start pusht_sw_n64_d40000_mse_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40000_mse.pt
+[2026-12-02 17:28:29] start pusht_sw_n64_d40000_mse_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40000_mse.pt
+[2026-12-02 17:37:22] start pusht_sw_n64_d40001_minmax_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40001_minmax.pt
+[2026-12-02 17:49:31] start pusht_sw_n64_d40001_minmax_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40001_minmax.pt
+[2026-12-02 18:01:22] start pusht_sw_n64_d40001_p999_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40001_p999.pt
+[2026-12-02 18:09:30] start pusht_sw_n64_d40001_p999_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40001_p999.pt
+[2026-12-02 18:18:08] start pusht_sw_n64_d40001_mse_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40001_mse.pt
+[2026-12-02 18:26:47] start pusht_sw_n64_d40001_mse_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40001_mse.pt
+[2026-12-02 18:35:27] start pusht_sw_n64_d40002_minmax_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40002_minmax.pt
+[2026-12-02 18:47:41] start pusht_sw_n64_d40002_minmax_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40002_minmax.pt
+[2026-12-02 19:00:08] start pusht_sw_n64_d40002_p999_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40002_p999.pt
+[2026-12-02 19:08:24] start pusht_sw_n64_d40002_p999_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40002_p999.pt
+[2026-12-02 19:16:32] start pusht_sw_n64_d40002_mse_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40002_mse.pt
+[2026-12-02 19:25:26] start pusht_sw_n64_d40002_mse_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40002_mse.pt
+[2026-12-02 19:33:50] start pusht_sw_n64_d40003_minmax_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40003_minmax.pt
+[2026-12-02 19:45:50] start pusht_sw_n64_d40003_minmax_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40003_minmax.pt
+[2026-12-02 19:57:39] start pusht_sw_n64_d40003_p999_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40003_p999.pt
+[2026-12-02 20:05:55] start pusht_sw_n64_d40003_p999_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40003_p999.pt
+[2026-12-02 20:14:40] start pusht_sw_n64_d40003_mse_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40003_mse.pt
+[2026-12-02 20:23:19] start pusht_sw_n64_d40003_mse_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.parts=[predictor] +quant.ranges_in=results/ranges/sweep/methods/n64_40003_mse.pt
+[2026-12-02 20:31:59] start pusht_allf_ada940_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/encpred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:9.4}
+[2026-12-02 20:44:46] start pusht_allf_ada940_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/encpred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:9.4}
+[2026-12-02 20:58:03] start pusht_allf_ada940_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/encpred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:9.4}
+[2026-12-02 21:11:10] start pusht_allf_ada777_s42 seed=42 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/encpred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:7.77}
+[2026-12-02 21:23:25] start pusht_allf_ada777_s43 seed=43 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/encpred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:7.77}
+[2026-12-02 21:35:56] start pusht_allf_ada777_s44 seed=44 +quant.wbits=4 +quant.abits=4 +quant.ranges_in=results/ranges/encpred_w4a4_pusht.pt +quant.set_hi={adaLN_modulation:7.77}
+[2026-12-02 21:48:26] start dp_mech_smoke
+[2026-12-02 22:01:51] start dp_mech_B0_w4a8_s1000
+[2026-12-02 22:57:50] start dp_mech_L1_cond197_s1000
+[2026-12-02 23:53:35] start dp_mech_L2_cond86_s1000
+[2026-12-03 00:49:15] start dp_mech_L3_cond10_s1000
+[2026-12-03 01:44:36] start dp_mech_L4_cond10negfp_s1000
+[2026-12-03 02:44:07] start dp_mech_L5_conda5_s1000
+[2026-12-03 03:39:57] start dp_mech_L6_conda6_s1000
+[2026-12-03 04:35:37] start dp_mech_L7_conda4negfp_s1000
+[2026-12-03 05:34:06] start dp_mech_B0_w4a8_s2000
+[2026-12-03 06:30:11] start dp_mech_L6_conda6_s2000
+[2026-12-03 07:25:55] start dp_mech_L5_conda5_s2000
+[2026-12-03 08:22:05] start dp_mech_M1_final1a4_s1000
+[2026-12-03 09:20:04] start dp_mech_M2_final1a4negfp_s1000

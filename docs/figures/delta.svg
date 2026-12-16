@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 386" width="960" height="386" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" role="img" aria-label="PushT success against the forced step size at the action input: 4-, 5- and 6-bit curves overlap, near 80 percent up to 0.52 and about 25 percent from 0.58; 8-bit falls too; keeping the negatives at full precision restores 73 to 78 percent">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#666666"/></marker></defs>
+<line x1="70" y1="330.0" x2="940" y2="330.0" stroke="#e6e6e6"/>
+<text x="60" y="334.0" font-size="12" fill="#666666" text-anchor="end">0</text>
+<line x1="70" y1="270.0" x2="940" y2="270.0" stroke="#e6e6e6"/>
+<text x="60" y="274.0" font-size="12" fill="#666666" text-anchor="end">20</text>
+<line x1="70" y1="210.0" x2="940" y2="210.0" stroke="#e6e6e6"/>
+<text x="60" y="214.0" font-size="12" fill="#666666" text-anchor="end">40</text>
+<line x1="70" y1="150.0" x2="940" y2="150.0" stroke="#e6e6e6"/>
+<text x="60" y="154.0" font-size="12" fill="#666666" text-anchor="end">60</text>
+<line x1="70" y1="90.0" x2="940" y2="90.0" stroke="#e6e6e6"/>
+<text x="60" y="94.0" font-size="12" fill="#666666" text-anchor="end">80</text>
+<line x1="70" y1="30.0" x2="940" y2="30.0" stroke="#e6e6e6"/>
+<text x="60" y="34.0" font-size="12" fill="#666666" text-anchor="end">100</text>
+<text x="190.8" y="352" font-size="12" fill="#666666" text-anchor="middle">0.4</text>
+<text x="311.7" y="352" font-size="12" fill="#666666" text-anchor="middle">0.5</text>
+<text x="432.5" y="352" font-size="12" fill="#666666" text-anchor="middle">0.6</text>
+<text x="553.3" y="352" font-size="12" fill="#666666" text-anchor="middle">0.7</text>
+<text x="674.2" y="352" font-size="12" fill="#666666" text-anchor="middle">0.8</text>
+<text x="795.0" y="352" font-size="12" fill="#666666" text-anchor="middle">0.9</text>
+<text x="915.8" y="352" font-size="12" fill="#666666" text-anchor="middle">1.0</text>
+<line x1="70" y1="66.0" x2="940" y2="66.0" stroke="#9a9a9a" stroke-dasharray="2 4"/><text x="940" y="58.0" font-size="12" fill="#666666" text-anchor="end">unquantized 88</text>
+<line x1="380.5" y1="30" x2="380.5" y2="330" stroke="#0c0d12" stroke-dasharray="5 4"/><text x="388.5" y="44" font-size="12" fill="#0c0d12">0.557: every negative rounds to 0 (4-bit)</text>
+<polyline points="130.4,84.0 251.3,75.9 299.6,104.1 335.8,116.1 372.1,222.0 408.3,260.1 456.7,260.1 553.3,243.9 734.6,248.1 915.8,273.9" fill="none" stroke="#2b519c" stroke-width="2"/>
+<circle cx="130.4" cy="84.0" r="3.5" fill="#2b519c"/>
+<circle cx="251.3" cy="75.9" r="3.5" fill="#2b519c"/>
+<circle cx="299.6" cy="104.1" r="3.5" fill="#2b519c"/>
+<circle cx="335.8" cy="116.1" r="3.5" fill="#2b519c"/>
+<circle cx="372.1" cy="222.0" r="3.5" fill="#2b519c"/>
+<circle cx="408.3" cy="260.1" r="3.5" fill="#2b519c"/>
+<circle cx="456.7" cy="260.1" r="3.5" fill="#2b519c"/>
+<circle cx="553.3" cy="243.9" r="3.5" fill="#2b519c"/>
+<circle cx="734.6" cy="248.1" r="3.5" fill="#2b519c"/>
+<circle cx="915.8" cy="273.9" r="3.5" fill="#2b519c"/>
+<polyline points="130.4,75.9 251.3,86.1 299.6,87.9 335.8,111.9 372.1,198.0 408.3,240.0 456.7,254.1 553.3,252.0 734.6,261.9 915.8,252.0" fill="none" stroke="#a83825" stroke-width="2" stroke-dasharray="7 4"/>
+<circle cx="130.4" cy="75.9" r="3.5" fill="#a83825"/>
+<circle cx="251.3" cy="86.1" r="3.5" fill="#a83825"/>
+<circle cx="299.6" cy="87.9" r="3.5" fill="#a83825"/>
+<circle cx="335.8" cy="111.9" r="3.5" fill="#a83825"/>
+<circle cx="372.1" cy="198.0" r="3.5" fill="#a83825"/>
+<circle cx="408.3" cy="240.0" r="3.5" fill="#a83825"/>
+<circle cx="456.7" cy="254.1" r="3.5" fill="#a83825"/>
+<circle cx="553.3" cy="252.0" r="3.5" fill="#a83825"/>
+<circle cx="734.6" cy="261.9" r="3.5" fill="#a83825"/>
+<circle cx="915.8" cy="252.0" r="3.5" fill="#a83825"/>
+<polyline points="130.4,84.0 251.3,80.1 299.6,92.1 335.8,111.9 372.1,225.9 408.3,255.9 456.7,248.1 553.3,248.1 734.6,255.9 915.8,252.0" fill="none" stroke="#8c8c8c" stroke-width="2" stroke-dasharray="2 3"/>
+<circle cx="130.4" cy="84.0" r="3.5" fill="#8c8c8c"/>
+<circle cx="251.3" cy="80.1" r="3.5" fill="#8c8c8c"/>
+<circle cx="299.6" cy="92.1" r="3.5" fill="#8c8c8c"/>
+<circle cx="335.8" cy="111.9" r="3.5" fill="#8c8c8c"/>
+<circle cx="372.1" cy="225.9" r="3.5" fill="#8c8c8c"/>
+<circle cx="408.3" cy="255.9" r="3.5" fill="#8c8c8c"/>
+<circle cx="456.7" cy="248.1" r="3.5" fill="#8c8c8c"/>
+<circle cx="553.3" cy="248.1" r="3.5" fill="#8c8c8c"/>
+<circle cx="734.6" cy="255.9" r="3.5" fill="#8c8c8c"/>
+<circle cx="915.8" cy="252.0" r="3.5" fill="#8c8c8c"/>
+<rect x="294.6" y="81.1" width="10" height="10" fill="#fff" stroke="#0c0d12" stroke-width="1.6"/>
+<rect x="451.7" y="247.0" width="10" height="10" fill="#fff" stroke="#0c0d12" stroke-width="1.6"/>
+<rect x="729.6" y="241.0" width="10" height="10" fill="#fff" stroke="#0c0d12" stroke-width="1.6"/>
+<circle cx="456.7" cy="96.0" r="5" fill="#007439"/>
+<circle cx="734.6" cy="111.9" r="5" fill="#007439"/>
+<circle cx="456.7" cy="96.0" r="5" fill="#007439"/>
+<circle cx="734.6" cy="105.9" r="5" fill="#007439"/>
+<line x1="90" y1="200" x2="116" y2="200" stroke="#2b519c" stroke-width="2"/>
+<text x="126" y="204" font-size="12.5" fill="#0c0d12">4-bit</text>
+<line x1="90" y1="220" x2="116" y2="220" stroke="#a83825" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="126" y="224" font-size="12.5" fill="#0c0d12">5-bit</text>
+<line x1="90" y1="240" x2="116" y2="240" stroke="#8c8c8c" stroke-width="2" stroke-dasharray="2 3"/>
+<text x="126" y="244" font-size="12.5" fill="#0c0d12">6-bit</text>
+<rect x="98" y="255" width="10" height="10" fill="#fff" stroke="#0c0d12" stroke-width="1.6"/>
+<text x="126" y="264" font-size="12.5" fill="#0c0d12">8-bit</text>
+<circle cx="103" cy="280" r="5" fill="#007439"/>
+<text x="126" y="284" font-size="12.5" fill="#0c0d12">negatives kept at full precision</text>
+<text x="505.0" y="374" font-size="12" fill="#666666" text-anchor="middle">Step size between 4-bit levels at the action input (forced)</text>
+<text x="18" y="180.0" font-size="12" fill="#666666" text-anchor="middle" transform="rotate(-90 18 180.0)">PushT success (%)</text>
+</svg>

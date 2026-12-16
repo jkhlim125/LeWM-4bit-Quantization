@@ -1,0 +1,9 @@
+fp_n10 --env tworoom --seed 42 --n-steps 10
+rb_enc_w4a4_s42 --env tworoom --seed 42 --n-steps 10 --parts encoder --wbits 4 --abits 4 --ranges ../results/ranges/enc_w4a4_tworoom.pt
+rb_enc_w4a4_s43 --env tworoom --seed 43 --n-steps 10 --parts encoder --wbits 4 --abits 4 --ranges ../results/ranges/enc_w4a4_tworoom.pt
+rb_enc_w4a4_s44 --env tworoom --seed 44 --n-steps 10 --parts encoder --wbits 4 --abits 4 --ranges ../results/ranges/enc_w4a4_tworoom.pt
+pusht_fp --env pusht --seed 42 --n-steps 30
+pusht_pred_w4a4_ro_s42 --env pusht --seed 42 --n-steps 30 --parts predictor --wbits 4 --abits 4 --ranges ../results/ranges/pred_w4a4_pusht.pt
+pusht_pcal4_c7_s42 --env pusht --seed 42 --n-steps 30 --parts predictor --wbits 4 --abits 4 --ranges ../results/ranges/pcal/pusht_pred_c4_7.pt
+pusht_pred_negzero_s42 --env pusht --seed 42 --n-steps 30 --parts predictor --wbits 4 --abits 4 --ranges ../results/ranges/pred_w4a4_pusht.pt --neg-zero adaLN_modulation
+fp_n10__rep2 --env tworoom --seed 42 --n-steps 10

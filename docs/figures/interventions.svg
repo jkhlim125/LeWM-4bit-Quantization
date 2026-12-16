@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 378" width="940" height="378" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" role="img" aria-label="PushT success: unquantized 88.0; working range 80.7, with negatives set to 0 23.3; collapsed range 26.0, with negatives kept at full precision 74.0, with this input at 8 bits 77.3, with bias correction 64.7">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#666666"/></marker></defs>
+<line x1="330.0" y1="30" x2="330.0" y2="324" stroke="#e6e6e6"/>
+<text x="330.0" y="344" font-size="12" fill="#666666" text-anchor="middle">0</text>
+<line x1="444.0" y1="30" x2="444.0" y2="324" stroke="#e6e6e6"/>
+<text x="444.0" y="344" font-size="12" fill="#666666" text-anchor="middle">20</text>
+<line x1="558.0" y1="30" x2="558.0" y2="324" stroke="#e6e6e6"/>
+<text x="558.0" y="344" font-size="12" fill="#666666" text-anchor="middle">40</text>
+<line x1="672.0" y1="30" x2="672.0" y2="324" stroke="#e6e6e6"/>
+<text x="672.0" y="344" font-size="12" fill="#666666" text-anchor="middle">60</text>
+<line x1="786.0" y1="30" x2="786.0" y2="324" stroke="#e6e6e6"/>
+<text x="786.0" y="344" font-size="12" fill="#666666" text-anchor="middle">80</text>
+<line x1="900.0" y1="30" x2="900.0" y2="324" stroke="#e6e6e6"/>
+<text x="900.0" y="344" font-size="12" fill="#666666" text-anchor="middle">100</text>
+<text x="318" y="59" font-size="13.5" fill="#666666" text-anchor="end">Unquantized model</text>
+<rect x="330" y="45" width="501.6" height="20" fill="#cfcfcf"/>
+<text x="839.6" y="60" font-size="13" fill="#0c0d12">88.0</text>
+<line x1="20" y1="74" x2="900" y2="74" stroke="#9a9a9a"/>
+<text x="318" y="99" font-size="13.5" fill="#666666" text-anchor="end">Working range</text>
+<rect x="330" y="85" width="460.0" height="20" fill="#8c8c8c"/>
+<text x="798.0" y="100" font-size="13" fill="#0c0d12">80.7</text>
+<text x="318" y="139" font-size="13.5" fill="#0c0d12" text-anchor="end" font-weight="700">… with this input's negatives set to 0</text>
+<rect x="330" y="125" width="132.8" height="20" fill="#a83825"/>
+<text x="470.8" y="140" font-size="13" fill="#0c0d12">23.3</text>
+<line x1="20" y1="154" x2="900" y2="154" stroke="#9a9a9a"/>
+<text x="318" y="179" font-size="13.5" fill="#666666" text-anchor="end">Collapsed range</text>
+<rect x="330" y="165" width="148.2" height="20" fill="#8c8c8c"/>
+<text x="486.2" y="180" font-size="13" fill="#0c0d12">26.0</text>
+<text x="318" y="219" font-size="13.5" fill="#0c0d12" text-anchor="end" font-weight="700">… with the negatives kept at full precision</text>
+<rect x="330" y="205" width="421.8" height="20" fill="#007439"/>
+<text x="759.8" y="220" font-size="13" fill="#0c0d12">74.0</text>
+<text x="318" y="259" font-size="13.5" fill="#666666" text-anchor="end">… with this input at 8 bits</text>
+<rect x="330" y="245" width="440.6" height="20" fill="#e2e2e2"/>
+<text x="778.6" y="260" font-size="13" fill="#0c0d12">77.3</text>
+<text x="318" y="299" font-size="13.5" fill="#666666" text-anchor="end">… with bias correction</text>
+<rect x="330" y="285" width="368.8" height="20" fill="#e2e2e2"/>
+<text x="706.8" y="300" font-size="13" fill="#0c0d12">64.7</text>
+<text x="615.0" y="366" font-size="12" fill="#666666" text-anchor="middle">PushT success (%), 150 episodes per bar</text>
+</svg>

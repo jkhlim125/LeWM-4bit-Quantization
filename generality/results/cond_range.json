@@ -1,0 +1,132 @@
+[
+ {
+  "model": "π0.5 (lerobot/pi05_base)",
+  "steps": [
+   1.0,
+   0.9,
+   0.8,
+   0.7,
+   0.6,
+   0.5,
+   0.4,
+   0.3,
+   0.2,
+   0.1
+  ],
+  "min": -0.27846452593803406,
+  "max": 5.47856330871582,
+  "max_per_step": [
+   1.5156373977661133,
+   0.5834950804710388,
+   0.9001291394233704,
+   0.9432879090309143,
+   1.290242075920105,
+   1.1827791929244995,
+   1.3972641229629517,
+   2.00295352935791,
+   3.4857516288757324,
+   5.47856330871582
+  ],
+  "zp4": 1,
+  "delta4": 0.3838018556435903,
+  "collapse4": false,
+  "zp8": 12,
+  "collapse8": false,
+  "threshold4": 8.076500000000001
+ },
+ {
+  "model": "π0.5 (lerobot/pi05_libero_finetuned)",
+  "steps": [
+   1.0,
+   0.9,
+   0.8,
+   0.7,
+   0.6,
+   0.5,
+   0.4,
+   0.3,
+   0.2,
+   0.1
+  ],
+  "min": -0.2784632742404938,
+  "max": 3.9911677837371826,
+  "max_per_step": [
+   1.1511616706848145,
+   1.0317989587783813,
+   1.1415170431137085,
+   1.1898021697998047,
+   1.2671630382537842,
+   1.56139075756073,
+   1.7181380987167358,
+   1.920192837715149,
+   2.5698444843292236,
+   3.9911677837371826
+  ],
+  "zp4": 1,
+  "delta4": 0.2846420705318451,
+  "collapse4": false,
+  "zp8": 17,
+  "collapse8": false,
+  "threshold4": 8.076500000000001
+ },
+ {
+  "model": "GR00T (nvidia/GR00T-N1.5-3B)",
+  "steps": [
+   0,
+   250,
+   500,
+   750
+  ],
+  "min": -0.27846455574035645,
+  "max": 0.5916848182678223,
+  "max_per_step": [
+   0.5916848182678223,
+   0.4623188078403473,
+   0.27217212319374084,
+   0.4220477044582367
+  ],
+  "zp4": 5,
+  "delta4": 0.05800995826721191,
+  "collapse4": false,
+  "zp8": 82,
+  "collapse8": false,
+  "threshold4": 8.076500000000001,
+  "n_inference_steps": 4,
+  "found": {
+   "timestep_embedder.linear_1.bias": "action_head.model.timestep_encoder.timestep_embedder.linear_1.bias",
+   "timestep_embedder.linear_1.weight": "action_head.model.timestep_encoder.timestep_embedder.linear_1.weight",
+   "timestep_embedder.linear_2.bias": "action_head.model.timestep_encoder.timestep_embedder.linear_2.bias",
+   "timestep_embedder.linear_2.weight": "action_head.model.timestep_encoder.timestep_embedder.linear_2.weight"
+  }
+ },
+ {
+  "model": "GR00T (nvidia/GR00T-N1.6-3B)",
+  "steps": [
+   0,
+   250,
+   500,
+   750
+  ],
+  "min": -0.27844858169555664,
+  "max": 0.7003867626190186,
+  "max_per_step": [
+   0.7003867626190186,
+   0.5605444312095642,
+   0.4841821491718292,
+   0.4626699686050415
+  ],
+  "zp4": 4,
+  "delta4": 0.06525568962097168,
+  "collapse4": false,
+  "zp8": 73,
+  "collapse8": false,
+  "threshold4": 8.076500000000001,
+  "n_inference_steps": 4,
+  "found": {
+   "timestep_embedder.linear_1.bias": "action_head.model.timestep_encoder.timestep_embedder.linear_1.bias",
+   "timestep_embedder.linear_1.weight": "action_head.model.timestep_encoder.timestep_embedder.linear_1.weight",
+   "timestep_embedder.linear_2.bias": "action_head.model.timestep_encoder.timestep_embedder.linear_2.bias",
+   "timestep_embedder.linear_2.weight": "action_head.model.timestep_encoder.timestep_embedder.linear_2.weight"
+  }
+ }
+]

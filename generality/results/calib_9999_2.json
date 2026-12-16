@@ -1,0 +1,350 @@
+{
+ "ranges": {
+  "diffusion.rgb_encoder.backbone.0": {
+   "min": -1.0047948360443115,
+   "max": 2.6399998664855957,
+   "calls": 38
+  },
+  "diffusion.rgb_encoder.backbone.4.0.conv1": {
+   "min": 0.0,
+   "max": 4.875837326049805,
+   "calls": 38
+  },
+  "diffusion.rgb_encoder.backbone.4.0.conv2": {
+   "min": 0.0,
+   "max": 10.010787010192871,
+   "calls": 38
+  },
+  "diffusion.rgb_encoder.backbone.4.1.conv1": {
+   "min": 0.0,
+   "max": 14.344438552856445,
+   "calls": 38
+  },
+  "diffusion.rgb_encoder.backbone.4.1.conv2": {
+   "min": 0.0,
+   "max": 11.612316131591797,
+   "calls": 38
+  },
+  "diffusion.rgb_encoder.backbone.5.0.conv1": {
+   "min": 0.0,
+   "max": 23.331787109375,
+   "calls": 38
+  },
+  "diffusion.rgb_encoder.backbone.5.0.conv2": {
+   "min": 0.0,
+   "max": 12.417055130004883,
+   "calls": 38
+  },
+  "diffusion.rgb_encoder.backbone.5.0.downsample.0": {
+   "min": 0.0,
+   "max": 23.331787109375,
+   "calls": 38
+  },
+  "diffusion.rgb_encoder.backbone.5.1.conv1": {
+   "min": 0.0,
+   "max": 12.648305892944336,
+   "calls": 38
+  },
+  "diffusion.rgb_encoder.backbone.5.1.conv2": {
+   "min": 0.0,
+   "max": 8.337808609008789,
+   "calls": 38
+  },
+  "diffusion.rgb_encoder.backbone.6.0.conv1": {
+   "min": 0.0,
+   "max": 17.118196487426758,
+   "calls": 38
+  },
+  "diffusion.rgb_encoder.backbone.6.0.conv2": {
+   "min": 0.0,
+   "max": 8.695334434509277,
+   "calls": 38
+  },
+  "diffusion.rgb_encoder.backbone.6.0.downsample.0": {
+   "min": 0.0,
+   "max": 17.118196487426758,
+   "calls": 38
+  },
+  "diffusion.rgb_encoder.backbone.6.1.conv1": {
+   "min": 0.0,
+   "max": 13.801513671875,
+   "calls": 38
+  },
+  "diffusion.rgb_encoder.backbone.6.1.conv2": {
+   "min": 0.0,
+   "max": 7.409811496734619,
+   "calls": 38
+  },
+  "diffusion.rgb_encoder.backbone.7.0.conv1": {
+   "min": 0.0,
+   "max": 16.391876220703125,
+   "calls": 38
+  },
+  "diffusion.rgb_encoder.backbone.7.0.conv2": {
+   "min": 0.0,
+   "max": 7.036387920379639,
+   "calls": 38
+  },
+  "diffusion.rgb_encoder.backbone.7.0.downsample.0": {
+   "min": 0.0,
+   "max": 16.391876220703125,
+   "calls": 38
+  },
+  "diffusion.rgb_encoder.backbone.7.1.conv1": {
+   "min": 0.0,
+   "max": 11.294365882873535,
+   "calls": 38
+  },
+  "diffusion.rgb_encoder.backbone.7.1.conv2": {
+   "min": 0.0,
+   "max": 6.339200019836426,
+   "calls": 38
+  },
+  "diffusion.rgb_encoder.pool.nets": {
+   "min": 0.0,
+   "max": 13.71503734588623,
+   "calls": 38
+  },
+  "diffusion.rgb_encoder.out": {
+   "min": -0.9643833041191101,
+   "max": 0.9777741432189941,
+   "calls": 38
+  },
+  "diffusion.unet.diffusion_step_encoder.1": {
+   "min": -0.999999463558197,
+   "max": 1.0,
+   "calls": 3800
+  },
+  "diffusion.unet.diffusion_step_encoder.3": {
+   "min": -0.30884116888046265,
+   "max": 1.9431589841842651,
+   "calls": 3800
+  },
+  "diffusion.unet.down_modules.0.0.conv1.block.0": {
+   "min": -4.0355448722839355,
+   "max": 4.268275737762451,
+   "calls": 3800
+  },
+  "diffusion.unet.down_modules.0.0.cond_encoder.1": {
+   "min": -0.288006454706192,
+   "max": 1.974622130393982,
+   "calls": 3800
+  },
+  "diffusion.unet.down_modules.0.0.conv2.block.0": {
+   "min": -2.1556310653686523,
+   "max": 2.2462875843048096,
+   "calls": 3800
+  },
+  "diffusion.unet.down_modules.0.0.residual_conv": {
+   "min": -4.0355448722839355,
+   "max": 4.268275737762451,
+   "calls": 3800
+  },
+  "diffusion.unet.down_modules.0.1.conv1.block.0": {
+   "min": -4.5951762199401855,
+   "max": 5.484377861022949,
+   "calls": 3800
+  },
+  "diffusion.unet.down_modules.0.1.cond_encoder.1": {
+   "min": -0.288006454706192,
+   "max": 1.974622130393982,
+   "calls": 3800
+  },
+  "diffusion.unet.down_modules.0.1.conv2.block.0": {
+   "min": -5.696969032287598,
+   "max": 3.668999433517456,
+   "calls": 3800
+  },
+  "diffusion.unet.down_modules.0.2": {
+   "min": -4.675535678863525,
+   "max": 6.409426212310791,
+   "calls": 3800
+  },
+  "diffusion.unet.down_modules.1.0.conv1.block.0": {
+   "min": -17.3894100189209,
+   "max": 17.03952407836914,
+   "calls": 3800
+  },
+  "diffusion.unet.down_modules.1.0.cond_encoder.1": {
+   "min": -0.288006454706192,
+   "max": 1.974622130393982,
+   "calls": 3800
+  },
+  "diffusion.unet.down_modules.1.0.conv2.block.0": {
+   "min": -1.2212110757827759,
+   "max": 1.864561915397644,
+   "calls": 3800
+  },
+  "diffusion.unet.down_modules.1.0.residual_conv": {
+   "min": -17.3894100189209,
+   "max": 17.03952407836914,
+   "calls": 3800
+  },
+  "diffusion.unet.down_modules.1.1.conv1.block.0": {
+   "min": -24.10294532775879,
+   "max": 25.23183250427246,
+   "calls": 3800
+  },
+  "diffusion.unet.down_modules.1.1.cond_encoder.1": {
+   "min": -0.288006454706192,
+   "max": 1.974622130393982,
+   "calls": 3800
+  },
+  "diffusion.unet.down_modules.1.1.conv2.block.0": {
+   "min": -4.574896812438965,
+   "max": 4.27950382232666,
+   "calls": 3800
+  },
+  "diffusion.unet.down_modules.1.2": {
+   "min": -24.38363265991211,
+   "max": 25.221147537231445,
+   "calls": 3800
+  },
+  "diffusion.unet.down_modules.2.0.conv1.block.0": {
+   "min": -17.995609283447266,
+   "max": 21.112091064453125,
+   "calls": 3800
+  },
+  "diffusion.unet.down_modules.2.0.cond_encoder.1": {
+   "min": -0.288006454706192,
+   "max": 1.974622130393982,
+   "calls": 3800
+  },
+  "diffusion.unet.down_modules.2.0.conv2.block.0": {
+   "min": -2.361109495162964,
+   "max": 3.909853935241699,
+   "calls": 3800
+  },
+  "diffusion.unet.down_modules.2.0.residual_conv": {
+   "min": -17.995609283447266,
+   "max": 21.112091064453125,
+   "calls": 3800
+  },
+  "diffusion.unet.down_modules.2.1.conv1.block.0": {
+   "min": -5.075123310089111,
+   "max": 9.786609649658203,
+   "calls": 3800
+  },
+  "diffusion.unet.down_modules.2.1.cond_encoder.1": {
+   "min": -0.288006454706192,
+   "max": 1.974622130393982,
+   "calls": 3800
+  },
+  "diffusion.unet.down_modules.2.1.conv2.block.0": {
+   "min": -1.6452052593231201,
+   "max": 2.0141828060150146,
+   "calls": 3800
+  },
+  "diffusion.unet.mid_modules.0.conv1.block.0": {
+   "min": -5.260077476501465,
+   "max": 14.290607452392578,
+   "calls": 3800
+  },
+  "diffusion.unet.mid_modules.0.cond_encoder.1": {
+   "min": -0.288006454706192,
+   "max": 1.974622130393982,
+   "calls": 3800
+  },
+  "diffusion.unet.mid_modules.0.conv2.block.0": {
+   "min": -2.0088160037994385,
+   "max": 2.18644642829895,
+   "calls": 3800
+  },
+  "diffusion.unet.mid_modules.1.conv1.block.0": {
+   "min": -5.419857501983643,
+   "max": 15.937932968139648,
+   "calls": 3800
+  },
+  "diffusion.unet.mid_modules.1.cond_encoder.1": {
+   "min": -0.288006454706192,
+   "max": 1.974622130393982,
+   "calls": 3800
+  },
+  "diffusion.unet.mid_modules.1.conv2.block.0": {
+   "min": -4.2208685874938965,
+   "max": 2.6783721446990967,
+   "calls": 3800
+  },
+  "diffusion.unet.up_modules.0.0.conv1.block.0": {
+   "min": -5.628236293792725,
+   "max": 15.828094482421875,
+   "calls": 3800
+  },
+  "diffusion.unet.up_modules.0.0.cond_encoder.1": {
+   "min": -0.288006454706192,
+   "max": 1.974622130393982,
+   "calls": 3800
+  },
+  "diffusion.unet.up_modules.0.0.conv2.block.0": {
+   "min": -1.3944679498672485,
+   "max": 3.0270614624023438,
+   "calls": 3800
+  },
+  "diffusion.unet.up_modules.0.0.residual_conv": {
+   "min": -5.628236293792725,
+   "max": 15.828094482421875,
+   "calls": 3800
+  },
+  "diffusion.unet.up_modules.0.1.conv1.block.0": {
+   "min": -6.426558494567871,
+   "max": 12.703301429748535,
+   "calls": 3800
+  },
+  "diffusion.unet.up_modules.0.1.cond_encoder.1": {
+   "min": -0.288006454706192,
+   "max": 1.974622130393982,
+   "calls": 3800
+  },
+  "diffusion.unet.up_modules.0.1.conv2.block.0": {
+   "min": -4.18893575668335,
+   "max": 4.347050189971924,
+   "calls": 3800
+  },
+  "diffusion.unet.up_modules.1.0.conv1.block.0": {
+   "min": -24.38363265991211,
+   "max": 25.221147537231445,
+   "calls": 3800
+  },
+  "diffusion.unet.up_modules.1.0.cond_encoder.1": {
+   "min": -0.288006454706192,
+   "max": 1.974622130393982,
+   "calls": 3800
+  },
+  "diffusion.unet.up_modules.1.0.conv2.block.0": {
+   "min": -2.936751127243042,
+   "max": 2.0905821323394775,
+   "calls": 3800
+  },
+  "diffusion.unet.up_modules.1.0.residual_conv": {
+   "min": -24.38363265991211,
+   "max": 25.221147537231445,
+   "calls": 3800
+  },
+  "diffusion.unet.up_modules.1.1.conv1.block.0": {
+   "min": -41.60816955566406,
+   "max": 45.32122039794922,
+   "calls": 3800
+  },
+  "diffusion.unet.up_modules.1.1.cond_encoder.1": {
+   "min": -0.288006454706192,
+   "max": 1.974622130393982,
+   "calls": 3800
+  },
+  "diffusion.unet.up_modules.1.1.conv2.block.0": {
+   "min": -3.4522366523742676,
+   "max": 4.718461513519287,
+   "calls": 3800
+  },
+  "diffusion.unet.final_conv.0.block.0": {
+   "min": -125.50997161865234,
+   "max": 118.81056213378906,
+   "calls": 3800
+  },
+  "diffusion.unet.final_conv.1": {
+   "min": -0.3088435232639313,
+   "max": 8.594292640686035,
+   "calls": 3800
+  }
+ },
+ "calib_success": 50.0
+}
