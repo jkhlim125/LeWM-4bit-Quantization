@@ -1,4 +1,4 @@
-# World Model 4-bit Quantization
+# Tracing a 4-bit failure in the LeWM world model
 
 **Portfolio page:** https://jkhlim125.github.io/project-lewm.html
 
